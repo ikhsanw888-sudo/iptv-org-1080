@@ -9,6 +9,16 @@ https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
 https://d1l7vcuh4hn9ei.cloudfront.net/8OutOf10Cats_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="A New Life In The Sun" group-title="Unclassified",A New Life In The Sun [1080]
 https://d36zu8tswi4fqu.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A&E: Alaska State Troopers" group-title="Unclassified",A&E: Alaska State Troopers [1080]
+https://bdddaddb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQWxhc2thU3RhdGVUcm9vcGVyc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A&E: Live PD Greatest Shifts" group-title="Unclassified",A&E: Live PD Greatest Shifts [1080]
+https://fc88f384.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGl2ZVBER3JlYXRlc3RTaGlmdHNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A&E: Live PD Presents" group-title="Unclassified",A&E: Live PD Presents [1080]
+https://amg00276-amg00276c26-vizio-us-8687.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A&E: Storage Wars" group-title="Unclassified",A&E: Storage Wars [1080]
+https://4f756c5c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU3RvcmFnZVdhcnNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="A&E: The First 48" group-title="Unclassified",A&E: The First 48 [1080]
+https://9cf535ad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRmlyc3Q0OF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ABC 20/20" group-title="Unclassified",ABC 20/20 [1080]
 https://d4bq78o8d5tf5.cloudfront.net/ABC_2020.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ace TV" group-title="Unclassified",Ace TV [1080]
@@ -27,6 +37,8 @@ https://linear-888.frequency.stream/dist/xumo/888/hls/master/playlist.m3u8
 https://aegis-cloudfront-1.tubi.video/baa32c24-e707-4bf8-9f81-d26eb6baa3dc/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="All Out Reality" group-title="Unclassified",All Out Reality [1080]
 https://d3kyucsyhwa3ht.cloudfront.net/All_Out_Reality.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="America Says" group-title="Unclassified",America Says [1080]
+https://d2uij1im12h4nm.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="America's Boating Channel" group-title="Unclassified",America's Boating Channel [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04c3a27e-c2a0-420b-8eef-7dae9ab93056/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="America's Got Talent" group-title="Unclassified",America's Got Talent [1080]
@@ -38,15 +50,37 @@ https://d2yn8dyffvmgy.cloudfront.net/AmericanIdol_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="American Pickers by History" group-title="Unclassified",American Pickers by History [1080]
 https://pb-k9ikw6ov8z4qi.akamaized.net/American_Pickers_by_History.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="American Stories" group-title="Unclassified",American Stories [1080]
-https://a-cdn.klowdtv.com/live2/asn/playlist.m3u8
+https://linear-1016.frequency.stream/dist/stirr/1016/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ancient Aliens" group-title="Unclassified",Ancient Aliens [1080]
+https://4c4558f5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW5jaWVudEFsaWVuc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="APA.az" tvg-name="APA TV HD" group-title="Unclassified",APA TV HD [1080]
+http://stream.apa.tv/apastream/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aqui y Ahora" group-title="Unclassified",Aqui y Ahora [1080]
+https://linear-306.frequency.stream/mt/vizio/306/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Automotion" group-title="Unclassified",Automotion [1080]
 https://streams2.sofast.tv/sofastplayout/0c3229e2-6ca5-4714-859e-c0ac6b9aa58a_0_HLS/master.m3u8
+#EXTINF:-1 tvg-id="Ayaz.az" tvg-name="Ayaz TV HD" group-title="Unclassified",Ayaz TV HD [1080]
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8
+#EXTINF:-1 tvg-id="AzStar.az" tvg-name="Azstar TV HD" group-title="Unclassified",Azstar TV HD [1080]
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Baggage" group-title="Unclassified",Baggage [1080]
+https://d2juxqbzlqzsb4.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="Baku.az" tvg-name="Baku TV HD" group-title="Unclassified",Baku TV HD [1080]
+https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bang Bang TV" group-title="Unclassified",Bang Bang TV [1080]
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Barbie and Friends" group-title="Unclassified",Barbie and Friends [1080]
 https://d1xqdnwy1bo05f.cloudfront.net/barb.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Bargain Hunt" group-title="Unclassified",BBC Bargain Hunt [1080]
+https://7ef46ad2.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/Vml6aW9fQmFyZ2Fpbkh1bnRfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Dinos 24/7" group-title="Unclassified",BBC Dinos 24/7 [1080]
+https://amg00793-amg00793c35-vizio-us-9690.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC Drama" group-title="Unclassified",BBC Drama [1080]
 https://pb-0ix3l1oxmg1fj.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC Drama Italy" group-title="Unclassified",BBC Drama Italy [1080]
 https://amg00793-amg00793c41-rakuten-it-5445.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Food" group-title="Unclassified",BBC Food [1080]
+https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDRm9vZF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC Impossible" group-title="Unclassified",BBC Impossible [1080]
 https://bbc-impossible-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BBC Top Gear" group-title="Unclassified",BBC Top Gear [1080]
@@ -61,6 +95,8 @@ https://amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv/playlist.m3u8
 https://amg00793-amg00793c43-rakuten-it-5537.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Beach Bonfire Vibes" group-title="Unclassified",Beach Bonfire Vibes [1080]
 https://d104o6d3ybbtr3.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ben Azelart" group-title="Unclassified",Ben Azelart [1080]
+https://424e6d3a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQmVuQXplbGFydF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Best Action TV" group-title="Unclassified",Best Action TV [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Best Drama TV" group-title="Unclassified",Best Drama TV [1080]
@@ -74,7 +110,7 @@ https://doumbtmvnsp0z.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Beyond Paranormal" group-title="Unclassified",Beyond Paranormal [1080]
 https://videoelephantlimited-beyondparanormal-1-us.ohlscdn.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Big 12 Studios" group-title="Unclassified",Big 12 Studios [1080]
-https://d18pj8s9gbivdq.cloudfront.net/The_Big_12.m3u8
+https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Billboard TV" group-title="Unclassified",Billboard TV [1080]
 https://d2zmd59prfyzho.cloudfront.net/Billboard_TV.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Billiards+" group-title="Unclassified",Billiards+ [1080]
@@ -91,16 +127,24 @@ https://4399c7ad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 https://streams2.sofast.tv/umaxx/v1/0196d96223231ea506ec2e7986613e/0196d96312d71ebd416a37ff7b3317/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bollywood Masala" group-title="Unclassified",Bollywood Masala [1080]
 https://streams2.sofast.tv/vglive-sk-373192/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bonanza Billies TV" group-title="Unclassified",Bonanza Billies TV [1080]
+https://tricoast-tv-bonanzabilliestv-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bondi Rescue" group-title="Unclassified",Bondi Rescue [1080]
 https://pb-xcqdiadvt1x0q.akamaized.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bowling TV" group-title="Unclassified",Bowling TV [1080]
+https://wurltripleb.global.transmit.live/hls/6a5fb045d8950f7f33594d53/v1/eleven_bowlingtv_1/vizio_us/latest/main/hls/bowl.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Brave Wilderness" group-title="Unclassified",Brave Wilderness [1080]
 https://d95zc3i1pxhs7.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bravo Vault" group-title="Unclassified",Bravo Vault [1080]
 https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Breaking News" group-title="Unclassified",Breaking News [1080]
+https://amg02703-amg02703c18-vizio-us-6423.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Bring It!" group-title="Unclassified",Bring It! [1080]
 https://pb-46i4usnz2g1z1.akamaized.net/Bring_It.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="British Screen Classics" group-title="Unclassified",British Screen Classics [1080]
 https://amg00654-itv-amg00654c25-samsung-gb-4838.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Business Insider" group-title="Unclassified",Business Insider [1080]
+https://amg01920-amg01920c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BuzzFeed Celeb" group-title="Unclassified",BuzzFeed Celeb [1080]
 https://d1gdoah3axw004.cloudfront.net/BuzzFeed_Celeb.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BuzzFeed Tasty" group-title="Unclassified",BuzzFeed Tasty [1080]
@@ -134,7 +178,9 @@ https://amg00654-itv-amg00654c2-samsung-au-925.playouts.now.amagi.tv/itv-cdwmug/
 #EXTINF:-1 tvg-id="" tvg-name="Comedy Tadka" group-title="Unclassified",Comedy Tadka [1080]
 https://streams2.sofast.tv/WiseM3U8_27/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Conan O'Brien TV" group-title="Unclassified",Conan O'Brien TV [1080]
-https://pb-nhrhhcia276e2.akamaized.net/Conan_OBrien_TV.m3u8
+https://d1nu0yp2dagil0.cloudfront.net/Conan_OBrien_TV.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Confess by Nosey" group-title="Unclassified",Confess by Nosey [1080]
+https://amg00514-amg00514c4-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cook's Country Channel" group-title="Unclassified",Cook's Country Channel [1080]
 https://amg01420-amg01420c5-xumo-us-3817.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CooTel Nicaragua" group-title="Unclassified",CooTel Nicaragua [1080]
@@ -143,18 +189,22 @@ http://138.117.4.70:8075/channel9/playlist.m3u8
 https://d32e935uzaanj4.cloudfront.net/e66911c8_a9c5_4206_979f_1ad694dcb8ad/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cowboy Movie Channel" group-title="Unclassified",Cowboy Movie Channel [1080]
 https://streams2.sofast.tv/sofastplayout/32eb332e-f644-46e5-ad91-e55ad80d14f7_0_HLS/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Cox Meriden Public Access Channel 15 (Meriden CT)" group-title="Unclassified",Cox Meriden Public Access Channel 15 (Meriden CT) [1080]
-http://applevalley.coxctv.com/live-1/live/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cozy Vibes" group-title="Unclassified",Cozy Vibes [1080]
 https://d2tyl7oi9wycxs.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Craftsy" group-title="Unclassified",Craftsy [1080]
 https://linear-492.frequency.stream/dist/stirr/492/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CraftsyTV" group-title="Unclassified",CraftsyTV [1080]
 https://linear-492.frequency.stream/dist/xumo/492/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Creator TV" group-title="Unclassified",Creator TV [1080]
+https://amg16070-amg16070c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Crime & Justice" group-title="Unclassified",Crime & Justice [1080]
-https://linear-474.frequency.stream/dist/glewedtv/474/hls/master/playlist.m3u8
+https://d1vsdt3c2xcxl2.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Crime ThrillHer" group-title="Unclassified",Crime ThrillHer [1080]
+https://6b9d2a66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWVUaHJpbGxIZXJfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="CrimeFlix" group-title="Unclassified",CrimeFlix [1080]
 https://dgx2snzx175pa.cloudfront.net/scheduler/scheduleMaster/391.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Crimes Cults Killers" group-title="Unclassified",Crimes Cults Killers [1080]
+https://7fc4fb3d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fS3JpbWluYWxfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Crímenes Reales" group-title="Unclassified",Crímenes Reales [1080]
 https://amg01796-amg01796c13-rakuten-gb-6739.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Cuisine Culture" group-title="Unclassified",Cuisine Culture [1080]
@@ -175,6 +225,8 @@ https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
 https://pb-z02izgi68rhao.akamaized.net/Dance_Moms.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Danger Vision" group-title="Unclassified",Danger Vision [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/453971f3-855a-455e-9353-ebbb069583a4/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Dawson's Creek & Party of Five" group-title="Unclassified",Dawson's Creek & Party of Five [1080]
+https://dmi86patgkjtf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Dazn Ringside" group-title="Unclassified",Dazn Ringside [1080]
 https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Death Valley Days" group-title="Unclassified",Death Valley Days [1080]
@@ -219,10 +271,14 @@ https://d310j9emjmcwry.cloudfront.net/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/racingmag.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Equus TV" group-title="Unclassified",Equus TV [1080]
 https://d2gwqf8gdwq1zs.cloudfront.net/scheduler/scheduleMaster/426.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Escape Perfecto" group-title="Unclassified",Escape Perfecto [1080]
+https://d1k068ma0trhah.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Escape to the Country" group-title="Unclassified",Escape to the Country [1080]
 https://amg00145-amg00145c11-samsung-au-6579.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Escape TV" group-title="Unclassified",Escape TV [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4da91549-1762-4d60-b8b7-db07ef7ee64b/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Esports Edge" group-title="Unclassified",Esports Edge [1080]
+https://linear-1005.frequency.stream/mt/vizio/1005/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Estilo y Vida" group-title="Unclassified",Estilo y Vida [1080]
 https://4a7284f0c8334835adb8f223c36fbc37.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6232/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Evidence of Evil" group-title="Unclassified",Evidence of Evil [1080]
@@ -247,16 +303,30 @@ https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8
 https://rivermonstergermany-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FON Music" group-title="Unclassified",FON Music [1080]
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Food Network: Best of Bobby Flay" group-title="Unclassified",Food Network: Best of Bobby Flay [1080]
+https://amg00136-wbd-amg00136c81-vizio-us-9385.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Food Network: Chef vs Chef" group-title="Unclassified",Food Network: Chef vs Chef [1080]
+https://amg00136-wbd-amg00136c78-vizio-us-9381.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Food Network: Delicious Eats" group-title="Unclassified",Food Network: Delicious Eats [1080]
+https://amg00136-wbd-amg00136c80-vizio-us-9384.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Food Network: Home Cooking" group-title="Unclassified",Food Network: Home Cooking [1080]
+https://amg00136-wbd-amg00136c79-vizio-us-9382.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Four In A Bed" group-title="Unclassified",Four In A Bed [1080]
+https://wurlall3media.global.transmit.live/hls/684330e0efdff2f214fb95ba/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FOX Sports" group-title="Unclassified",FOX Sports [1080]
-https://amg02855-foxsports-amg02855c1-xumo-us-1755.playouts.now.amagi.tv/Fox-Sports-AmazonNews/playlist.m3u8
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FrankenPlus" group-title="Unclassified",FrankenPlus [1080]
 https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Free Movies+" group-title="Unclassified",Free Movies+ [1080]
+https://amg02042-amg02042c26-vizio-us-4381.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="FreeTV Estelar" group-title="Unclassified",FreeTV Estelar [1080]
 https://d38sud5af047z8.cloudfront.net/ftveu.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Galanes" group-title="Unclassified",Galanes [1080]
+https://linear-325.frequency.stream/mt/vizio/325/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Game & Fish TV" group-title="Unclassified",Game & Fish TV [1080]
-https://d32bh11mbsmi60.cloudfront.net/Game_Fish_TV.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Gardening With Monty Don" group-title="Unclassified",Gardening With Monty Don [1080]
-https://aegis-cloudfront-1.tubi.video/b82a751c-18e0-417c-92c1-d476319da423/playlist.m3u8
+https://amg00436-osg-amg00436c7-vizio-us-8353.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gardening with Monty Don" group-title="Unclassified",Gardening with Monty Don [1080]
+https://all3media-gardening-with-monty-don-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ge Fast" group-title="Unclassified",ge Fast [1080]
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Genie K Drama" group-title="Unclassified",Genie K Drama [1080]
@@ -273,10 +343,18 @@ https://d2icntm6fhxrry.cloudfront.net/master.m3u8
 https://cdn3.wowza.com/5/Ny9jK1A1Q3h4N1VZ/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Graham Norton Germany" group-title="Unclassified",Graham Norton Germany [1080]
 https://amg00654-itv-amg00654c37-rakuten-de-7600.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Grandes Parejas" group-title="Unclassified",Grandes Parejas [1080]
+https://linear-318.frequency.stream/mt/vizio/318/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="GrowthDay Network" group-title="Unclassified",GrowthDay Network [1080]
+https://linear-1130.frequency.stream/mt/vizio/1130/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="GunAZ.az" tvg-name="GunAZ TV" group-title="Unclassified",GunAZ TV [1080]
+https://tv.gunaz.tv/hls/live.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hagerty" group-title="Unclassified",Hagerty [1080]
 https://dqw6u0upa8l21.cloudfront.net/Hagerty.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hardcore Pawn" group-title="Unclassified",Hardcore Pawn [1080]
-https://amg00627-amg00627c8-rakuten-uk-4801.playouts.now.amagi.tv/playlist.m3u8
+https://amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HeartFelt TV" group-title="Unclassified",HeartFelt TV [1080]
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/74c455d4-625a-448a-8ba7-d086e6462245/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Heartland" group-title="Unclassified",Heartland [1080]
 https://pb-a0c87g3b3mtrw.akamaized.net/Heartland.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hell's Kitchen Germany" group-title="Unclassified",Hell's Kitchen Germany [1080]
@@ -290,11 +368,23 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf
 #EXTINF:-1 tvg-id="" tvg-name="Heritage+" group-title="Unclassified",Heritage+ [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Highway Thru Hell" group-title="Unclassified",Highway Thru Hell [1080]
-https://duplpbng64yvf.cloudfront.net/HighwayThruHell.m3u8
+https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="History & Warfare Now" group-title="Unclassified",History & Warfare Now [1080]
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="History 365" group-title="Unclassified",History 365 [1080]
 https://pb-162j8hrspp1iq.akamaized.net/History_365.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Channel: Ax Men" group-title="Unclassified",History Channel: Ax Men [1080]
+https://8d46229f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXhNZW5fSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Channel: Deal Zone" group-title="Unclassified",History Channel: Deal Zone [1080]
+https://acae5ac4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRGVhbFpvbmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Channel: Ice Road Truckers" group-title="Unclassified",History Channel: Ice Road Truckers [1080]
+https://aenetworks.global.transmit.live/hls/67be3e4696054518835e5d04/v1/aenetworks_iceroadtruckers_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Channel: Modern Marvels" group-title="Unclassified",History Channel: Modern Marvels [1080]
+https://afa672a3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTW9kZXJuTWFydmVsc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Channel: Torque" group-title="Unclassified",History Channel: Torque [1080]
+https://c9c2f259.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVG9ycXVlX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Channel: Xtreme Outdoor" group-title="Unclassified",History Channel: Xtreme Outdoor [1080]
+https://787fc879.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2tpbGxzQW5kVGhyaWxsc19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Homerun TV" group-title="Unclassified",Homerun TV [1080]
 https://streams2.sofast.tv/WiseM3U8_29/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Hoop TV" group-title="Unclassified",Hoop TV [1080]
@@ -322,11 +412,13 @@ https://amg00276-amg00276c17-samsung-gb-3791.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Intervention by A&E" group-title="Unclassified",Intervention by A&E [1080]
 https://pb-5kduxc2en4kdz.akamaized.net/Intervention_by_AE.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ION Mystery" group-title="Unclassified",ION Mystery [1080]
-https://aegis-cloudfront-1.tubi.video/3b6afc3b-97f7-4f22-99f4-7bcff60fc39d/playlist.m3u8
+https://pb-usmbvsgwcg8pc.akamaized.net/Ion_Mystery_US.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Island Vibes" group-title="Unclassified",Island Vibes [1080]
 https://d3fe47ml3w3qj1.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ITSF" group-title="Unclassified",ITSF [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20a0ac30-d157-4400-8f64-3c52b37c645c/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jail" group-title="Unclassified",Jail [1080]
+https://langleyproductions-jail-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Jewelry Television Espanol" group-title="Unclassified",Jewelry Television Espanol [1080]
 https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/72b5a55e4c35445f9e742871aa0aefa2/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="JoJo's Bizarre Adventure" group-title="Unclassified",JoJo's Bizarre Adventure [1080]
@@ -341,44 +433,62 @@ https://d2fdocl6hmu0hh.cloudfront.net/dfa54c7d_1154_425d_a2b8_6ea994157976/hls/p
 https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US1700017NM&channel_id=newid_271&tp=samsung_tvplus
 #EXTINF:-1 tvg-id="" tvg-name="K Food by CJ ENM" group-title="Unclassified",K Food by CJ ENM [1080]
 https://dmxcualdgbo80.cloudfront.net/b2c874a8_68b3_49cb_9435_0264a4d32e4a/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="K POP by CJ ENM" group-title="Unclassified",K POP by CJ ENM [1080]
+https://d3kmrn2mstrnk5.cloudfront.net/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="K Stories by CJ ENM" group-title="Unclassified",K Stories by CJ ENM [1080]
 https://d50a1g0nh14ou.cloudfront.net/e91c6419_2e45_4f6c_a646_b912658d73b8/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Kiddo+" group-title="Unclassified",Kiddo+ [1080]
 https://streams2.sofast.tv/sofastplayout/8258122f-b4c0-416b-a2db-8407847f0c3c_1000015692_HLS/master.m3u8
+#EXTINF:-1 tvg-id="KNMusic.az" tvg-name="KN Music TV" group-title="Unclassified",KN Music TV [1080]
+https://cdn4.yayin.com.tr/kntv/video.m3u8
+#EXTINF:-1 tvg-id="Konul.az" tvg-name="Konul TV" group-title="Unclassified",Konul TV [1080]
+http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Kung Fu+" group-title="Unclassified",Kung Fu+ [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="KVF" group-title="Unclassified",KVF [1080]
 https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="La Fea Más Bella" group-title="Unclassified",La Fea Más Bella [1080]
+https://linear-575.frequency.stream/mt/vizio/575/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Las 3 Marías" group-title="Unclassified",Las 3 Marías [1080]
+https://linear-328.frequency.stream/mt/vizio/328/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lassie" group-title="Unclassified",Lassie [1080]
 https://xumo-xumoent-ch833-p47sj.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Latino Classic TV" group-title="Unclassified",Latino Classic TV [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Latino Vibes" group-title="Unclassified",Latino Vibes [1080]
 https://amg00375-fusemedia-latinovibes-xumo-qyjhw.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Law by Mike" group-title="Unclassified",Law by Mike [1080]
+https://34cd7a42.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGF3YnlNaWtlX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Leaderboard Sports News" group-title="Unclassified",Leaderboard Sports News [1080]
 https://amg02703-amg02703c20-samsung-au-9093.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Leave It to Beaver" group-title="Unclassified",Leave It to Beaver [1080]
 https://xumo-xumoent-ch826-z0h0h.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Let's Make A Deal Classic" group-title="Unclassified",Let's Make A Deal Classic [1080]
 https://d35koolwpjpqaf.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Lifetime Movie Favorites" group-title="Unclassified",Lifetime Movie Favorites [1080]
+https://5ee29b66.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSG9saWRheU1vdmllRmF2b3JpdGVzYnlMaWZldGltZV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lifetime Movies" group-title="Unclassified",Lifetime Movies [1080]
 https://amg00276-amg00276c21-samsung-gb-5270.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Lifetime Movies Love & Drama" group-title="Unclassified",Lifetime Movies Love & Drama [1080]
 https://d1s7megtamek6r.cloudfront.net/Lifetime_Love_and_Drama.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Lifetime: Dance Moms" group-title="Unclassified",Lifetime: Dance Moms [1080]
+https://amg00276-amg00276c9-vizio-us-4061.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Little House on the Prairie" group-title="Unclassified",Little House on the Prairie [1080]
 https://xumo-xumoent-vc-121-ghge7.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Little Women LA" group-title="Unclassified",Little Women LA [1080]
+https://pb-dg3i75yovavc4.akamaized.net/Little_Women_LA.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Live PD Presents" group-title="Unclassified",Live PD Presents [1080]
-https://d8o79xse42g9s.cloudfront.net/Live_PD_Presents.m3u8
+https://amg26277-amg26277c11-samsung-gb-11286.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="LOL TV" group-title="Unclassified",LOL TV [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fc63d5fd-b50e-4d3e-abdf-697d9b6cbf70/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Los Gipsy Kings" group-title="Unclassified",Los Gipsy Kings [1080]
 https://gipsy-kings-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6752/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Love 2 Hate TV" group-title="Unclassified",Love 2 Hate TV [1080]
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f3f3fb6-cec9-4a29-bc6c-90685947766e/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Luxe Fireplace Vibes" group-title="Unclassified",Luxe Fireplace Vibes [1080]
 https://pb-0yvknepz2ngjh.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Luxury Dreams TV" group-title="Unclassified",Luxury Dreams TV [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2f8307f7-cae4-4b19-afc0-32f4ba4ab4d0/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Magnolia Network: Chip & Jo Feels Like Home" group-title="Unclassified",Magnolia Network: Chip & Jo Feels Like Home [1080]
+https://amg00136-wbd-amg00136c82-vizio-us-9386.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mama Benz TV" group-title="Unclassified",Mama Benz TV [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65f99e10-8d57-460a-a6be-731d90cfe7b1/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mark Rober TV" group-title="Unclassified",Mark Rober TV [1080]
@@ -390,7 +500,7 @@ https://pb-zrn69przatyzi.akamaized.net/Matched_Married_Meet.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mayday Air Disaster" group-title="Unclassified",Mayday Air Disaster [1080]
 https://d1vx4007e1im6x.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MeatEater" group-title="Unclassified",MeatEater [1080]
-https://d7hbn1ntae5ib.cloudfront.net/playlist.m3u8
+https://linear-934.frequency.stream/mt/vizio/934/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mercury+" group-title="Unclassified",Mercury+ [1080]
 https://streams2.sofast.tv/sofastplayout/b7867c83-0c17-4de2-a74b-beb972c4f342_1000015693_HLS/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mi Miedo Canal" group-title="Unclassified",Mi Miedo Canal [1080]
@@ -400,7 +510,7 @@ https://streams2.sofast.tv/umaxx/v1/01971c1e82751ebd47042b72b0c032/01971c2023791
 #EXTINF:-1 tvg-id="" tvg-name="Mi Raza Canal Plus" group-title="Unclassified",Mi Raza Canal Plus [1080]
 https://streams2.sofast.tv/sofast3/v1/019835b55bef1ebd4704326f84ec86/019835ca63dd1ebd416a5a78cf461/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Military Heroes" group-title="Unclassified",Military Heroes [1080]
-https://d25lps4m0jar17.cloudfront.net/Military_Heroes.m3u8
+https://amg00276-amg00276c5-vizio-us-4059.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Million Dollar Dream Home" group-title="Unclassified",Million Dollar Dream Home [1080]
 https://pb-tc6lcocnesxgi.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Million Dollar Listing Vault" group-title="Unclassified",Million Dollar Listing Vault [1080]
@@ -414,15 +524,21 @@ https://pb-tc97nokxg85ph.akamaized.net/Mountain_Men.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mr. Beast" group-title="Unclassified",Mr. Beast [1080]
 https://aegis-cloudfront-1.tubi.video/cf8b86e9-932a-4454-99c5-32169b6a330f/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MrBeast" group-title="Unclassified",MrBeast [1080]
-https://d1uoaa28av70en.cloudfront.net/playlist.m3u8
+https://linear-647.frequency.stream/mt/vizio/647/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MSG SportsZone" group-title="Unclassified",MSG SportsZone [1080]
+https://37ed58e7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTVNHU3BvcnRzWm9uZV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mundo Series" group-title="Unclassified",Mundo Series [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Murder She Wrote" group-title="Unclassified",Murder She Wrote [1080]
 https://xumo-xumoent-vc-119-t7wx7.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Murdoch Mysteries" group-title="Unclassified",Murdoch Mysteries [1080]
+https://amg00654-itv-amg00654c45-vizio-us-10993.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MVMT of Culture" group-title="Unclassified",MVMT of Culture [1080]
 https://d2kwqe56yti97f.cloudfront.net/scheduler/scheduleMaster/490.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="My Money" group-title="Unclassified",My Money [1080]
 https://d3bqd6nz14unwy.cloudfront.net/scheduler/scheduleMaster/468.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Mysteria" group-title="Unclassified",Mysteria [1080]
+https://linear-541.frequency.stream/mt/vizio/541/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mythical 24/7" group-title="Unclassified",Mythical 24/7 [1080]
 https://pb-dq7godyssgjuz.akamaized.net/Mythical247.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="MyTime Movie Network France" group-title="Unclassified",MyTime Movie Network France [1080]
@@ -431,6 +547,8 @@ https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8
 https://appletree-mytimemoviegerman-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Mytime Movies" group-title="Unclassified",Mytime Movies [1080]
 https://mytimefrance-rakuten-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="N+ Univision 24/7" group-title="Unclassified",N+ Univision 24/7 [1080]
+https://linear-254.frequency.stream/mt/vizio/254/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Naija Gold Reels" group-title="Unclassified",Naija Gold Reels [1080]
 https://streams2.sofast.tv/WiseM3U8_11/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Naruto Germany" group-title="Unclassified",Naruto Germany [1080]
@@ -465,6 +583,8 @@ https://d29qczaufx5vc3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://pb-21qh1uz4mmkrs.akamaized.net/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Novelas Turcas" group-title="Unclassified",Novelas Turcas [1080]
 https://d3p1t3yzbr6q5d.cloudfront.net/Novelas_Turcas.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Novelas y Dramas" group-title="Unclassified",Novelas y Dramas [1080]
+https://amg00658-amg00658c99-vizio-us-7344.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="OAN Plus" group-title="Unclassified",OAN Plus [1080]
 https://oneamericanews-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Ocean Vibes" group-title="Unclassified",Ocean Vibes [2160]
@@ -477,6 +597,8 @@ https://d14kyo3ex6k293.cloudfront.net/playlist.m3u8
 https://d29rvfbwwm1vce.cloudfront.net/scheduler/scheduleMaster/459.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="OUTflix Movies" group-title="Unclassified",OUTflix Movies [1080]
 https://dg37ei3o66x3s.cloudfront.net/OutTV_US.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Pam Grier's Soul Flix" group-title="Unclassified",Pam Grier's Soul Flix [1080]
+https://6a6e5678.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU291bEZsaXhfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PBS Food" group-title="Unclassified",PBS Food [1080]
 https://d3w43rc3ob044a.cloudfront.net/PBS_Food.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="PBS Genealogy" group-title="Unclassified",PBS Genealogy [1080]
@@ -496,7 +618,7 @@ https://d16ecq77cfclte.cloudfront.net/Pocoyo_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pointless UK" group-title="Unclassified",Pointless UK [1080]
 https://dvqpty1sb3rry.cloudfront.net/PointlessUKPoweredbyBanijay_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Pokémon" group-title="Unclassified",Pokémon [1080]
-https://docpe51mdltl5.cloudfront.net/Pokemon_GB.m3u8
+https://amg01927-amg01927c3-vizio-us-11299.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Power Rangers" group-title="Unclassified",Power Rangers [1080]
 https://amg00461-eone-amg00461c2-firetv-us-5210.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Powertube TV" group-title="Unclassified",Powertube TV [1080]
@@ -505,6 +627,8 @@ https://streams2.sofast.tv/powertube_live/master.m3u8
 https://pb-w5i1ok5f9169m.akamaized.net/Project_Runway.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Property & Reno" group-title="Unclassified",Property & Reno [1080]
 https://linear-476.frequency.stream/dist/glewedtv/476/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Property Brothers" group-title="Unclassified",Property Brothers [1080]
+https://linear-684.frequency.stream/mt/vizio/684/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Q2 News Billings" group-title="Unclassified",Q2 News Billings [1080]
 https://aegis-cloudfront-1.tubi.video/e6096a30-3bca-4157-b9c7-d7aa84d16e9e/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Qué Culpa Tiene Fatmagül" group-title="Unclassified",Qué Culpa Tiene Fatmagül [1080]
@@ -525,12 +649,6 @@ https://b6244e915ee04a5aa758e863a55a6a3d.mediatailor.eu-west-1.amazonaws.com/v1/
 https://546609034c0e41d7b5852dd870ddb53b.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6216/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Crime Series Spain" group-title="Unclassified",Rakuten TV Crime Series Spain [1080]
 https://4ac0fe739f05408abf89ce151aced344.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6220/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Films Action" group-title="Unclassified",Rakuten TV Films Action [1080]
-https://01ac9352fbfa4204998783d41f9b1a2e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6068/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Films Comédie" group-title="Unclassified",Rakuten TV Films Comédie [1080]
-https://cc9f70371e7144e7acae4de8b5832d7a.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6183/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Films Drames" group-title="Unclassified",Rakuten TV Films Drames [1080]
-https://f396f4db84a54f7bb496b2541477b626.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6095/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Films Famille" group-title="Unclassified",Rakuten TV Films Famille [1080]
 https://b3088e48baab418a9a95dc8110a1b736.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6206/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Films Romance" group-title="Unclassified",Rakuten TV Films Romance [1080]
@@ -545,14 +663,10 @@ https://68f6dfd1f2bd415b9c42f1d383004b69.mediatailor.eu-west-1.amazonaws.com/v1/
 https://romance-rakuten-tv-de.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6475/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Romance Movies Italy" group-title="Unclassified",Rakuten TV Romance Movies Italy [1080]
 https://3e0f2491d8634a58967529df3f424c0d.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6193/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Romance Movies Spain" group-title="Unclassified",Rakuten TV Romance Movies Spain [1080]
-https://4b95c0f7aa2b4cae80f6515600154151.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6105/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Romance Movies UK" group-title="Unclassified",Rakuten TV Romance Movies UK [1080]
 https://2c88ed8c4df9479aa0c7138dc42115e2.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6194/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Sci-Fi Italy" group-title="Unclassified",Rakuten TV Sci-Fi Italy [1080]
 https://sci-fi-rakuten-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6430/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Sci-Fi Spain" group-title="Unclassified",Rakuten TV Sci-Fi Spain [1080]
-https://sci-fi-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6740/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Sci-Fi UK" group-title="Unclassified",Rakuten TV Sci-Fi UK [1080]
 https://sci-fi-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6241/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rakuten TV Séries Crime" group-title="Unclassified",Rakuten TV Séries Crime [1080]
@@ -573,6 +687,8 @@ https://lds-realcrimebeta-rakuten.amagi.tv/playlist.m3u8
 https://linear-475.frequency.stream/dist/glewedtv/475/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Real Housewives Vault" group-title="Unclassified",Real Housewives Vault [1080]
 https://xumo-xumoent-vc-123-8gq0q.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Rebelde" group-title="Unclassified",Rebelde [1080]
+https://linear-335.frequency.stream/mt/vizio/335/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Red Uno Santa Cruz" group-title="Unclassified",Red Uno Santa Cruz [1080]
 http://190.181.18.82:4111/play/a006/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rig TV" group-title="Unclassified",Rig TV [1080]
@@ -582,13 +698,15 @@ https://amg00654-itv-amg00654c24-samsung-gb-8890.playouts.now.amagi.tv/playlist.
 #EXTINF:-1 tvg-id="" tvg-name="Roku Sports Channel" group-title="Unclassified",Roku Sports Channel [1080]
 https://d3ialx0k0mla2a.cloudfront.net/Roku_Sports_Channel.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Rovr Pets" group-title="Unclassified",Rovr Pets [1080]
-https://pb-vbv1er6nemjg9.akamaized.net/Rovr_Pets.m3u8
+https://amg00111-amg00111c3-vizio-us-7695.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Saved by the Bell" group-title="Unclassified",Saved by the Bell [1080]
 https://xumo-xumoent-vc-111-0pd1g.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Scares by Shudder" group-title="Unclassified",Scares by Shudder [1080]
 https://amc-scaresbyshudder-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sci-Fi World" group-title="Unclassified",Sci-Fi World [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a985e052-6868-4365-ac45-52afe9008b25/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Screambox TV" group-title="Unclassified",Screambox TV [1080]
+https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sensical Jr" group-title="Unclassified",Sensical Jr [1080]
 https://d1p10fe1a9f857.cloudfront.net/Sensical_Jr.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sensical Makers" group-title="Unclassified",Sensical Makers [1080]
@@ -599,14 +717,32 @@ https://d3mznj2vub522l.cloudfront.net/playlist.m3u8
 https://d28efmnqar6ea8.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Series K Legacy" group-title="Unclassified",Series K Legacy [1080]
 https://d2uvezlpjwbhrx.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sesame Street" group-title="Unclassified",Sesame Street [1080]
+https://amg00722-amg00722c6-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Shades of Black" group-title="Unclassified",Shades of Black [1080]
 https://pb-mn2nw2xfj5wcy.akamaized.net/Shades_of_Black.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Shark Tank Latino" group-title="Unclassified",Shark Tank Latino [1080]
+https://d1dclv062w81ra.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Shockwave" group-title="Unclassified",Shockwave [1080]
+https://amg00376-amg00376c35-vizio-us-11502.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Shooting Sports Life" group-title="Unclassified",Shooting Sports Life [1080]
 https://linear-1312.frequency.stream/dist/stirr/1312/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ShopTV" group-title="Unclassified",ShopTV [1080]
+https://vizio.b-cdn.net/vizio-abr/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Shout! Movies" group-title="Unclassified",Shout! Movies [1080]
+https://amg00163-amg00163c15-vizio-us-7500.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ShowPlus.az" tvg-name="Show Plus TV" group-title="Unclassified",Show Plus TV [1080]
+https://rtmp.showplus.tv/hls/myshow.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Silent Witness & New Tricks" group-title="Unclassified",Silent Witness & New Tricks [1080]
+https://linear-797.frequency.stream/mt/vizio/797/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Silent Witness and New Tricks" group-title="Unclassified",Silent Witness and New Tricks [1080]
 https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SLVR" group-title="Unclassified",SLVR [1080]
+https://dnwqx9ivbd7ay.cloudfront.net/bbb/samshow/samshow.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Smosh" group-title="Unclassified",Smosh [1080]
 https://d2awq8rdysdj3u.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sony One Dramon" group-title="Unclassified",Sony One Dramon [1080]
+https://d1zt9t8ot2vk4.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Space Series" group-title="Unclassified",Space Series [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/18d329ef-d478-413c-b68f-c123494ac434/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Speed Sport 1" group-title="Unclassified",Speed Sport 1 [1080]
@@ -615,6 +751,8 @@ https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/eea68b79-bfe2-451e-a227-d637a5b9548a/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Sports First" group-title="Unclassified",Sports First [1080]
 https://d4ddgdmj1cvnm.cloudfront.net/scheduler/scheduleMaster/409.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ssundee" group-title="Unclassified",Ssundee [1080]
+https://8ad4ede6.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU1N1bmRlZV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Christian Hits" group-title="Unclassified",Stingray Christian Hits [1080]
 https://lotus.stingray.com/manifest/ose-144ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Stingray Country Greats" group-title="Unclassified",Stingray Country Greats [1080]
@@ -670,7 +808,7 @@ https://lotus.stingray.com/manifest/ose-232ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="" tvg-name="Storm Vibes" group-title="Unclassified",Storm Vibes [1080]
 https://d23gs0zonql31y.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Supermarket Sweep" group-title="Unclassified",Supermarket Sweep [1080]
-https://pb-zp5s7cka1vjrd.akamaized.net/Supermarket_Sweep.m3u8
+https://amg00145-letsplayinc-supermarketswep-xumo-59bvy.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="SURFER TV" group-title="Unclassified",SURFER TV [1080]
 https://dgwfm675921lp.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Surfing+" group-title="Unclassified",Surfing+ [1080]
@@ -703,14 +841,20 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9d
 https://streams2.sofast.tv/sofastplayout/WiseM3U8_21/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Breakfast Club on iHeartRadio" group-title="Unclassified",The Breakfast Club on iHeartRadio [1080]
 https://aegis-cloudfront-1.tubi.video/94121431-038e-4a12-9634-3978765cde03/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Conners" group-title="Unclassified",The Conners [1080]
+https://amg00353-amg00353c36-vizio-us-4756.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Curse of Oak Island" group-title="Unclassified",The Curse of Oak Island [1080]
 https://pb-jx22izjb024ns.akamaized.net/The_Curse_of_Oak_Island.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Diary Of A CEO" group-title="Unclassified",The Diary Of A CEO [1080]
 https://d27cdwalt3313h.cloudfront.net/TheDiaryofACEO_GB.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Ed Bassmaster Channel" group-title="Unclassified",The Ed Bassmaster Channel [1080]
+https://3bc24ab5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlRWRCYXNzbWFzdGVyU2hvd19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Explorers" group-title="Unclassified",The Explorers [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Grappling Network" group-title="Unclassified",The Grappling Network [1080]
 https://d1vwakhda3vp6p.cloudfront.net/scheduler/scheduleMaster/236.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Great British Baking Channel" group-title="Unclassified",The Great British Baking Channel [1080]
+https://linear-1675.frequency.stream/mt/vizio/1675/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Hotel Inspector" group-title="Unclassified",The Hotel Inspector [1080]
 https://amg00654-itv-amg00654c4-samsung-gb-8889.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Jack Hanna Channel" group-title="Unclassified",The Jack Hanna Channel [1080]
@@ -727,8 +871,12 @@ https://d1ob22c3xga9bf.cloudfront.net/Martha_Stewart_.m3u8
 https://d1w2am5ftcgjx5.cloudfront.net/TheOsbournes_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Ringer from Spotify" group-title="Unclassified",The Ringer from Spotify [1080]
 https://d34e6a6i7rp7yc.cloudfront.net/SONO91_Spotify.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Royalty Family" group-title="Unclassified",The Royalty Family [1080]
+https://6e346ea5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGhlUm95YWx0eUZhbWlseV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Shade Room" group-title="Unclassified",The Shade Room [1080]
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16481
+#EXTINF:-1 tvg-id="" tvg-name="The Three Stooges+" group-title="Unclassified",The Three Stooges+ [1080]
+https://amg02451-c3-amg02451c1-vizio-us-3670.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The Try Guys" group-title="Unclassified",The Try Guys [1080]
 https://d173iv46agmwo9.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="The UnXplained with William Shatner" group-title="Unclassified",The UnXplained with William Shatner [1080]
@@ -741,16 +889,18 @@ https://d1v8bveimipl8w.cloudfront.net/This_Old_House_Makers.m3u8
 https://d3qecywadovut1.cloudfront.net/TippingPointPoweredbyBanijay_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TNA Wrestling" group-title="Unclassified",TNA Wrestling [1080]
 https://dpltey7dr5q2g.cloudfront.net/TNA_Wrestling.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Tochka RF" group-title="Unclassified",Tochka RF [1080]
-http://stream.mcquack.net/161/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Todo Cine" group-title="Unclassified",Todo Cine [1080]
 https://aegis-cloudfront-1.tubi.video/be9224ff-0bff-440d-aa84-40afcb2150b5/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Todo Novelas Más Pasiones" group-title="Unclassified",Todo Novelas Más Pasiones [1080]
+https://448a93b8.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVG9kb05vdmVsYXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Tony Robbins" group-title="Unclassified",Tony Robbins [1080]
 https://pb-qon3pgefgm0aj.akamaized.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TOP Barça Spain" group-title="Unclassified",TOP Barça Spain [1080]
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Top Chef Vault" group-title="Unclassified",Top Chef Vault [1080]
 https://xumo-xumoent-vc-116-hrcw0.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Top Rank Classics" group-title="Unclassified",Top Rank Classics [1080]
+https://amg02359-amg02359c1-vizio-us-9209.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Top Sci-Fi" group-title="Unclassified",Top Sci-Fi [1080]
 https://amg00609-amg00609c5-rakuten-uk-3764.playouts.now.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TRACE UK" group-title="Unclassified",TRACE UK [1080]
@@ -759,18 +909,24 @@ https://amg01131-tracetv-amg01131c5-stirr-us-4389.playouts.now.amagi.tv/playlist
 https://amg00461-eone-amg00461c1-firetv-us-5209.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Travel Escapes" group-title="Unclassified",Travel Escapes [1080]
 https://videoelephantlimited-travelescapes-1-us.ohlscdn.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TruBlu" group-title="Unclassified",TruBlu [1080]
+https://trublufactual-trublu-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Trufa" group-title="Unclassified",Trufa [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/728c02aa-8bf4-4711-a911-30c6d1ad8570/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV Blossom" group-title="Unclassified",TV Blossom [1080]
 https://amg00437-amg00437c3-firetv-us-5409.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV One Crime & Justice" group-title="Unclassified",TV One Crime & Justice [1080]
-https://aegis-cloudfront-1.tubi.video/66353608-b293-407b-9e79-d69ba8b17594/playlist.m3u8
+https://7c2bd3bc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVFZPbmVDcmltZUp1c3RpY2VfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV One Stars & Stories" group-title="Unclassified",TV One Stars & Stories [1080]
+https://ec7b7225.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVFZPbmVTdGFyc1N0b3JpZXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="TV1 Plus" group-title="Unclassified",TV1 Plus [1080]
 https://ncdn.telewebion.ir/tv1plus/live/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="UFC" group-title="Unclassified",UFC [1080]
 https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Unchained TV" group-title="Unclassified",Unchained TV [1080]
-https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e6fe3169-15ec-4f33-b16c-c9fc37853d61/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Un gars une fille" group-title="Unclassified",Un gars une fille [1080]
+https://jmp2.uk/plu-62f3ece7b09fd6000783bfb9.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Una Familia De Diez" group-title="Unclassified",Una Familia De Diez [1080]
+https://linear-450.frequency.stream/mt/vizio/450/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Universal Action" group-title="Unclassified",Universal Action [1080]
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Universal Monsters" group-title="Unclassified",Universal Monsters [1080]
@@ -781,18 +937,24 @@ https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
 https://pb-frhhb6b56246j.akamaized.net/The_Universe.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Unleashed by DOGTV" group-title="Unclassified",Unleashed by DOGTV [1080]
 https://amg26269-dogtv-amg26269c2-stirr-us-8504.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="UnXplained Zone" group-title="Unclassified",UnXplained Zone [1080]
+https://2fb56834.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVW5YcGxhaW5lZFpvbmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Urban Action TV" group-title="Unclassified",Urban Action TV [1080]
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ad8ce96-5a3f-413e-ae15-7c2cef7bc8f8/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Valuetainment" group-title="Unclassified",Valuetainment [1080]
-https://videoelephant-limited-valuetainment-1-us.ohlscdn.wurl.tv/playlist.m3u8
+https://wurlvideoelephant.global.transmit.live/hls/69caeadcb02668b94c55d6df/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Van Helsing" group-title="Unclassified",Van Helsing [1080]
 https://dfis0p7athkt.cloudfront.net/Van_Helsing.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vevo '70s & '80s" group-title="Unclassified",Vevo '70s & '80s [1080]
 https://d38e11bvtr8xdq.cloudfront.net/Vevo70sand80s_GB.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Vevo '90s & '00s" group-title="Unclassified",Vevo '90s & '00s [1080]
+https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vevo '90s & '00s Italy" group-title="Unclassified",Vevo '90s & '00s Italy [1080]
 https://amg00056-amg00056c12-rakuten-it-3240.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vevo Country Rewind" group-title="Unclassified",Vevo Country Rewind [1080]
 https://dtpafgv4jlncv.cloudfront.net/mt/rsu/v1/channel/AZlegsFKILvcvwCBYqT4vQ-V2/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Vevo Hip Hop & R&B" group-title="Unclassified",Vevo Hip Hop & R&B [1080]
-https://d7i20u8nlyf1b.cloudfront.net/VevoHipHopRB_GB.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Vevo Hip-Hop & R&B" group-title="Unclassified",Vevo Hip-Hop & R&B [1080]
+https://amg00056-amg00056c26-rakuten-uk-3236.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vevo Pop Germany" group-title="Unclassified",Vevo Pop Germany [1080]
 https://amg00056-amg00056c7-rakuten-de-3245.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vevo Pop Italy" group-title="Unclassified",Vevo Pop Italy [1080]
@@ -803,18 +965,34 @@ https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
 https://d2n3779oy6efpi.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Vevo Schlager Pop" group-title="Unclassified",Vevo Schlager Pop [1080]
 https://amg00056-amg00056c15-rakuten-it-3241.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Vice: Dark Side Of" group-title="Unclassified",Vice: Dark Side Of [1080]
+https://amg00654-amg00654c37-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Voyages+" group-title="Unclassified",Voyages+ [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ff8d1526-e572-4bb5-8c93-560eb80115bf/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="WAPA+" group-title="Unclassified",WAPA+ [1080]
 https://d15svg0m77868y.cloudfront.net/v1/hemisphere_wapaplus_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Waterbear" group-title="Unclassified",Waterbear [1080]
 https://waterbear-waterbear-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: Bizarre Foods with Andrew Zimmern" group-title="Unclassified",WBTV: Bizarre Foods with Andrew Zimmern [1080]
+https://amg00136-wbd-amg00136c42-vizio-us-9169.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: How To" group-title="Unclassified",WBTV: How To [1080]
+https://amg00136-wbd-amg00136c16-vizio-us-9164.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: I Almost Got Away With It" group-title="Unclassified",WBTV: I Almost Got Away With It [1080]
+https://amg00136-wbd-amg00136c68-vizio-us-9168.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: MythBusters" group-title="Unclassified",WBTV: MythBusters [1080]
+https://amg00136-wbd-amg00136c44-vizio-us-9172.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: No Reservations" group-title="Unclassified",WBTV: No Reservations [1080]
+https://amg00136-wbd-amg00136c45-vizio-us-9171.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: The Dead Files" group-title="Unclassified",WBTV: The Dead Files [1080]
+https://amg00136-wbd-amg00136c69-vizio-us-9167.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WBTV: The Repair Shop" group-title="Unclassified",WBTV: The Repair Shop [1080]
+https://amg00136-wbd-amg00136c77-vizio-us-9193.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="WeShort" group-title="Unclassified",WeShort [1080]
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ea019bed-a45e-4dfe-a452-84f5f2f76ea9/manifest.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Western Bound" group-title="Unclassified",Western Bound [1080]
 https://ime-cw-stirr.otteravision.com/ime/cw/cw.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wicked Tuna" group-title="Unclassified",Wicked Tuna [1080]
-https://amg00353-amg00353c25-rakuten-us-4896.playouts.now.amagi.tv/playlist.m3u8
+https://amg00353-amg00353c55-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wicked Tuna Germany" group-title="Unclassified",Wicked Tuna Germany [1080]
 https://amg00353-amg00353c28-rakuten-us-4895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wild Nature" group-title="Unclassified",Wild Nature [1080]
@@ -822,7 +1000,7 @@ https://dhiy0zcig7ty1.cloudfront.net/scheduler/scheduleMaster/491.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wild Planet" group-title="Unclassified",Wild Planet [1080]
 https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wild West TV" group-title="Unclassified",Wild West TV [1080]
-https://pb-7m2kwpwgu3dqf.akamaized.net/playlist.m3u8
+https://linear-799.frequency.stream/dist/xumo/799/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Wildest Wish TV" group-title="Unclassified",Wildest Wish TV [1080]
 https://streams2.sofast.tv/sofast3/v1/0197e8dd18f31ebd4704322ec12ab7/0197e8dd477d1ea506ec3673c3696b/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Winter Vibes" group-title="Unclassified",Winter Vibes [1080]
@@ -830,7 +1008,7 @@ https://d11iakikomyd5e.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="WNBC-DT1" group-title="Unclassified",WNBC-DT1 [1080]
 https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
 #EXTINF:-1 tvg-id="" tvg-name="World of Love Island" group-title="Unclassified",World of Love Island [1080]
-https://worldofloveisland-rakuten.amagi.tv/playlist.m3u8
+https://amg00654-itv-amg00654c49-vizio-us-10554.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="World War TV" group-title="Unclassified",World War TV [1080]
 https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="World’s Most Evil Killers" group-title="Unclassified",World’s Most Evil Killers [1080]
@@ -839,6 +1017,10 @@ https://pb-b62f663v8jteu.akamaized.net/Worlds_Most_Evil_Killers.m3u8
 https://d368vp0qqzvkid.cloudfront.net/11603/88889708/hls/master.m3u8?ads.xumo_channelId=88889708a&ads.xumo_ifaType=&ads.xumo_providerId=3830&ads.xumo_providerName=NBCNWAS
 #EXTINF:-1 tvg-id="" tvg-name="WWE Superstar Central" group-title="Unclassified",WWE Superstar Central [1080]
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="WWXY-DT3 (Maranatha Radio Ministries)" group-title="Unclassified",WWXY-DT3 (Maranatha Radio Ministries) [1080]
+https://vip.livecastnet.com:3930/live/maranatharadiolive.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="X Games TV" group-title="Unclassified",X Games TV [1080]
+https://linear-916.frequency.stream/mt/vizio/916/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="XITE 80s Flashback" group-title="Unclassified",XITE 80s Flashback [1080]
 https://d1n314cytqn9r3.cloudfront.net/XITE_80s_Flashback.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="XITE 90s Throwback" group-title="Unclassified",XITE 90s Throwback [1080]
@@ -861,14 +1043,14 @@ https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e0
 https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Zarok TV Sorani" group-title="Unclassified",Zarok TV Sorani [1080]
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Zhara" group-title="Unclassified",Zhara [1080]
-http://stream.mcquack.net/386/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Zona TUDN" group-title="Unclassified",Zona TUDN [1080]
+https://linear-357.frequency.stream/mt/vizio/357/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="上虞1新闻综合" group-title="Unclassified",上虞1新闻综合 [1080]
 https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="上虞3新商都" group-title="Unclassified",上虞3新商都 [1080]
 https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="浙江国际" group-title="Unclassified",浙江国际 [1080]
-https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="之江纪录" group-title="Unclassified",之江纪录 [1080]
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="福州广播电视台新闻综合频道 (FZTV-1)" group-title="Unclassified",福州广播电视台新闻综合频道 (FZTV-1) [1080]
 http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="福州广播电视台都市生活频道 (FZTV-3)" group-title="Unclassified",福州广播电视台都市生活频道 (FZTV-3) [1080]
@@ -881,20 +1063,12 @@ https://streamer3.premio.link/alqamar/playlist.m3u8
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 #EXTINF:-1 tvg-id="WatarRadio.ae" tvg-name="Watar Radio" group-title="Unclassified" tvg-logo="https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png" tvg-country="AE",Watar Radio [1080]
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
-#EXTINF:-1 tvg-id="RTAEducation.af" tvg-name="RTA Education" group-title="Unclassified" tvg-logo="https://rta.af/artmedia/2022/12/rta-logo-final-300x185.png" tvg-country="AF",RTA Education [1080]
-https://rta-tv.akamaized.net/live/SD/RTA-4/RTA/RTA-4.m3u8
-#EXTINF:-1 tvg-id="ShantTV.am" tvg-name="Shant TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/AyitGj7.png" tvg-country="AM",Shant TV [1080]
-http://stream.mcquack.net/37/index.m3u8
 #EXTINF:-1 tvg-id="Canal2Misiones.ar" tvg-name="Canal 2 Misiones" group-title="Unclassified" tvg-logo="https://i.imgur.com/YqTNXDf.png" tvg-country="AR",Canal 2 Misiones [1080]
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-id="Canal21TV.ar" tvg-name="Canal 21 TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/Am7yMXg.png" tvg-country="AR",Canal 21 TV [1080]
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal3Formosa.ar" tvg-name="Canal 3 Formosa" group-title="Unclassified" tvg-logo="https://i.imgur.com/rVDrNIy.png" tvg-country="AR",Canal 3 Formosa [1080]
-https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3LaPampa.ar" tvg-name="Canal 3 La Pampa" group-title="Unclassified" tvg-logo="https://i.imgur.com/SsNFudZ.png" tvg-country="AR",Canal 3 La Pampa [1080]
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal4Jujuy.ar" tvg-name="Canal 4 Jujuy" group-title="Unclassified" tvg-logo="https://i.imgur.com/qB6I274.png" tvg-country="AR",Canal 4 Jujuy [1080]
-https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal50Morteros.ar" tvg-name="Canal 50 Morteros" group-title="Unclassified" tvg-logo="https://i.imgur.com/IDhgBav.png" tvg-country="AR",Canal 50 Morteros [1080]
 https://online.coopmorteros.coop/canal50/vivo.m3u8
 #EXTINF:-1 tvg-id="Canal79LaCosta.ar" tvg-name="Canal 79 La Costa" group-title="Unclassified" tvg-logo="https://i.imgur.com/HYuSqJy.png" tvg-country="AR",Canal 79 La Costa [1080]
@@ -915,6 +1089,8 @@ http://45.171.64.30:6060/play/a04n/index.m3u8
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-id="Telemax.ar" tvg-name="Telemax" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" tvg-country="AR",Telemax [1080]
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-id="TIVTelevision.ar" tvg-name="TIV Television" group-title="Unclassified" tvg-logo="https://i.imgur.com/gsgXGEj.png" tvg-country="AR",TIV Television [1080]
+https://videohd.live:19360/8008/8008.m3u8
 #EXTINF:-1 tvg-id="TVPublicaFueguina.ar" tvg-name="TV Publica Fueguina" group-title="Unclassified" tvg-logo="https://i.imgur.com/4dUvFqa.png" tvg-country="AR",TV Publica Fueguina [1080]
 https://nd106.republicaservers.com/hls/c8094/index.m3u8
 #EXTINF:-1 tvg-id="RTV.at" tvg-name="RTV" group-title="Unclassified" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/rtvat.png" tvg-country="AT",RTV [1080]
@@ -931,6 +1107,8 @@ https://wtvlive.b-cdn.net/playlist.m3u8
 http://158.172.155.130:8000/play/a0e7/index.m3u8
 #EXTINF:-1 tvg-id="TVLatina.bo" tvg-name="TV Latina" group-title="Unclassified" tvg-logo="https://i.imgur.com/V6wxEdh.png" tvg-country="BO",TV Latina [1080]
 https://castv10.plugstreaming.com:19360/redtv/redtv.m3u8
+#EXTINF:-1 tvg-id="UnivalleTelevision.bo" tvg-name="Univalle Television" group-title="Unclassified" tvg-logo="https://i.imgur.com/qgrWDIs.png" tvg-country="BO",Univalle Television [1080]
+https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-id="AmazonSat.br" tvg-name="Amazon Sat" group-title="Unclassified" tvg-logo="https://i.imgur.com/7rjCS5i.png" tvg-country="BR",Amazon Sat [1080]
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="BoasNovas.br" tvg-name="Boas Novas" group-title="Unclassified" tvg-logo="https://i.imgur.com/ZqhizdP.png" tvg-country="BR",Boas Novas [1080]
@@ -947,8 +1125,6 @@ https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 tvg-id="TVACritica.br" tvg-name="TV A Critica" group-title="Unclassified" tvg-logo="https://i.imgur.com/j51rBro.png" tvg-country="BR",TV A Critica [1080]
 https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" group-title="Unclassified" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" tvg-country="BR",TV Cultura [1080]
-https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8
 #EXTINF:-1 tvg-id="TVGazeta.br" tvg-name="TV Gazeta" group-title="Unclassified" tvg-logo="https://i.imgur.com/0sksWse.png" tvg-country="BR",TV Gazeta [1080]
 https://tv.nuvemplay.live/hls/40gtv/stream.m3u8
 #EXTINF:-1 tvg-id="TVVilaReal.br" tvg-name="TV Vila Real" group-title="Unclassified" tvg-logo="https://i.imgur.com/Z1uWe7g.png" tvg-country="BR",TV Vila Real [1080]
@@ -959,22 +1135,20 @@ http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 http://46.53.200.153:7777/play/svetloetv/index.m3u8
 #EXTINF:-1 tvg-id="Homeful.ca" tvg-name="Homeful" group-title="Unclassified" tvg-logo="https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png" tvg-country="CA",Homeful [1080]
 https://dn8a6xbnfncub.cloudfront.net/Homeful_US.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-name="Ici Radio-Canada Tele" group-title="Unclassified" tvg-logo="https://i.imgur.com/pFCJGj4.png" tvg-country="CA",Ici Radio-Canada Tele [1080p]
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="PrimeAsiaTV.ca" tvg-name="Prime Asia TV" group-title="Unclassified" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_Asia_HD.png" tvg-country="CA",Prime Asia TV [1080]
 https://stream.ottlive.co.in/primeasia/index.m3u8
 #EXTINF:-1 tvg-id="PTCPunjabiCanada.ca" tvg-name="PTC Punjabi Canada" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/88/PTC_Punjabi.png" tvg-country="CA",PTC Punjabi Canada [1080]
 https://stream.ottlive.co.in/ptccanada/index.m3u8
 #EXTINF:-1 tvg-id="SardariTV.ca" tvg-name="Sardari TV" group-title="Unclassified" tvg-country="CA",Sardari TV [1080]
 http://158.69.124.9:1935/sardaritv/sardaritv/playlist.m3u8
-#EXTINF:-1 tvg-id="SikhSpiritualCentreRexdale.ca" tvg-name="Sikh Spiritual Centre Rexdale" group-title="Unclassified" tvg-logo="https://i.imgur.com/YKXoIsr.png" tvg-country="CA",Sikh Spiritual Centre Rexdale [1080]
-https://cdn12.henico.net:8443/live/ssct/index.m3u8
 #EXTINF:-1 tvg-id="TamilVisionTV.ca" tvg-name="TamilVision-TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/DodsLuW.png" tvg-country="CA",TamilVision-TV [1080]
 https://live.cmr24.fm/TVI/HD/chunks.m3u8
 #EXTINF:-1 tvg-id="WildTV.ca" tvg-name="Wild TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a7/Wild_TV_logo_2020.png/960px-Wild_TV_logo_2020.png" tvg-country="CA",Wild TV [1080]
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaJura.ch" tvg-name="Canal Alpha Jura" group-title="Unclassified" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" tvg-country="CH",Canal Alpha Jura [1080]
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch" tvg-name="Canal Alpha Neuchatel" group-title="Unclassified" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" tvg-country="CH",Canal Alpha Neuchatel [1080]
-https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
 #EXTINF:-1 tvg-id="TVM3.ch" tvg-name="TVM 3" group-title="Unclassified" tvg-logo="https://i.imgur.com/zNJlFMg.png" tvg-country="CH",TVM 3 [1080]
 https://livevideo.infomaniak.com/streaming/livecast/tvm3/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal2Quellon.cl" tvg-name="Canal 2 Quellon" group-title="Unclassified" tvg-logo="https://i.imgur.com/MOwLCwT.png" tvg-country="CL",Canal 2 Quellon [1080]
@@ -983,20 +1157,20 @@ https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PuconTV.cl" tvg-name="Pucon TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/nO4cV3E.png" tvg-country="CL",Pucon TV [1080]
 https://redirector.dps.live/hls/pucontv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioPopularTV.cl" tvg-name="Radio Popular TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/71U0wTN.png" tvg-country="CL",Radio Popular TV [1080]
+https://tv.arkeo.cl:19360/8052/8052.m3u8
 #EXTINF:-1 tvg-id="RadioRitmoFM.cl" tvg-name="Radio Ritmo FM" group-title="Unclassified" tvg-logo="https://i.imgur.com/qU3E0kX.png" tvg-country="CL",Radio Ritmo FM [1080]
 https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
 #EXTINF:-1 tvg-id="RTVNuble.cl" tvg-name="RTV Nuble" group-title="Unclassified" tvg-logo="https://i.imgur.com/BDKgDZG.png" tvg-country="CL",RTV Nuble [1080]
 https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ThemaTelevision.cl" tvg-name="Thema Television" group-title="Unclassified" tvg-logo="https://www.thematelevision.cl/wp-content/uploads/2019/08/fffffffff.png" tvg-country="CL",Thema Television [1080]
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVUCT.cl" tvg-name="TV UCT" group-title="Unclassified" tvg-logo="https://i.imgur.com/tpI0WQH.png" tvg-country="CL",TV UCT [1080]
-https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR.cl" tvg-name="TVR" group-title="Unclassified" tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" tvg-country="CL",TVR [1080]
 https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ULosLagosTV.cl" tvg-name="U Los Lagos TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/HxUZseV.png" tvg-country="CL",U Los Lagos TV [1080]
 http://tv.ulagos.cl/web/live.m3u8
 #EXTINF:-1 tvg-id="UATV.cl" tvg-name="UATV" group-title="Unclassified" tvg-logo="https://i.imgur.com/BdZGS66.png" tvg-country="CL",UATV [1080]
-https://unlimited1-us.dps.live/uatv/uatv.smil/playlist.m3u8
+https://unlimited6-cl.dps.live/uatv/uatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="UTV.cl" tvg-name="UTV" group-title="Unclassified" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" tvg-country="CL",UTV [1080]
 https://v2.tustreaming.cl/utv/index.m3u8
 #EXTINF:-1 tvg-id="VisionPlusTV.cl" tvg-name="Vision Plus TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/mpNcG5F.png" tvg-country="CL",Vision Plus TV [1080]
@@ -1019,15 +1193,15 @@ https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 tvg-id="XinjiangTV2.cn" tvg-name="Xinjiang TV 2" group-title="Unclassified" tvg-logo="https://i.imgur.com/GXFLqxx.png" tvg-country="CN",Xinjiang TV 2 [1080]
 http://110.153.180.106:55555/out_3/index.m3u8
 #EXTINF:-1 tvg-id="XinjiangTV3.cn" tvg-name="Xinjiang TV 3" group-title="Unclassified" tvg-logo="https://i.imgur.com/l8S5qQB.png" tvg-country="CN",Xinjiang TV 3 [1080]
-https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV8.cn" tvg-name="Xinjiang TV 8" group-title="Unclassified" tvg-logo="https://i.imgur.com/JJw1Ndc.png" tvg-country="CN",Xinjiang TV 8 [1080]
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
+http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 #EXTINF:-1 tvg-id="XizangTVChinese.cn" tvg-name="Xizang TV Chinese" group-title="Unclassified" tvg-logo="https://i.imgur.com/V0v3ST5.png" tvg-country="CN",Xizang TV Chinese [1080]
 https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8
 #EXTINF:-1 tvg-id="XizangTVTibetan.cn" tvg-name="Xizang TV Tibetan" group-title="Unclassified" tvg-logo="https://i.imgur.com/NtvfnVV.png" tvg-country="CN",Xizang TV Tibetan [1080]
 https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 tvg-id="ZhejiangInternationalChannel.cn" tvg-name="Zhejiang International Channel" group-title="Unclassified" tvg-logo="https://i.imgur.com/XOL1Hph.png" tvg-country="CN",Zhejiang International Channel [1080]
 https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
+#EXTINF:-1 tvg-id="BestClasicosTV.cr" tvg-name="BestClasicosTV" group-title="Unclassified" tvg-logo="https://i.imgur.com/a/BRb8AVL.png" tvg-country="CR",BestClasicosTV [1080]
+https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="QuinceUCR.cr" tvg-name="Quince UCR" group-title="Unclassified" tvg-logo="https://i.imgur.com/U7DUlem.png" tvg-country="CR",Quince UCR [1080]
 https://wowza.ucr.ac.cr/quinceucr/_definst_/quinceucr.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SanVitoTelevision.cr" tvg-name="San Vito Television" group-title="Unclassified" tvg-logo="https://i.imgur.com/Yd7JOxr.png" tvg-country="CR",San Vito Television [1080]
@@ -1036,8 +1210,6 @@ https://stream.lamegatv.com/hls/sanvitotelevision/index.m3u8
 https://5d16127744872.streamlock.net/TVUNO/TVUNO/playlist.m3u8
 #EXTINF:-1 tvg-id="TVSurCanal14.cr" tvg-name="TV Sur Canal 14" group-title="Unclassified" tvg-logo="https://i.imgur.com/OpHYYZA.png" tvg-country="CR",TV Sur Canal 14 [1080]
 https://k20.usastreams.com:8081/tvsur/index.m3u8
-#EXTINF:-1 tvg-id="Sat7Arabic.cy" tvg-name="Sat 7 Arabic" group-title="Unclassified" tvg-logo="https://i.imgur.com/BzDjQeQ.png" tvg-country="CY",Sat 7 Arabic [1080]
-https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Sat7Turk.cy" tvg-name="Sat 7 Turk" group-title="Unclassified" tvg-logo="https://i.imgur.com/cKQIK4i.png" tvg-country="CY",Sat 7 Turk [1080]
 https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.cz" tvg-name="Animal Planet" group-title="Unclassified" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5c/Animal_Planet_2018_%28Vertical%29.svg/revision/latest?cb=20190715124953" tvg-country="CZ",Animal Planet [1080]
@@ -1171,16 +1343,11 @@ http://amaru.dyndns.org:8870/0.m3u8
 https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8
 #EXTINF:-1 tvg-id="Punt3.es" tvg-name="Punt 3" group-title="Unclassified" tvg-logo="https://i.imgur.com/i9tsnhD.png" tvg-country="ES",Punt 3 [1080]
 https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
-#EXTINF:-1 tvg-id="RadioTelevisionMarbella.es" tvg-name="Radio Television Marbella" group-title="Unclassified" tvg-logo="https://i.imgur.com/o9Ro8TR.png" tvg-country="ES",Radio Television Marbella [1080]
-https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
+#EXTINF:-1 tvg-id="TeleVigo.es" tvg-name="TeleVigo" group-title="Unclassified" tvg-logo="https://i.imgur.com/4iVmlFa.png" tvg-country="ES",TeleVigo [1080]
+#EXTVLCOPT:http-referrer=http://www.televigo.com
+https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8
 #EXTINF:-1 tvg-id="TelevisionCanaria.es" tvg-name="Television Canaria" group-title="Unclassified" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" tvg-country="ES",Television Canaria [1080]
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVCostaBrava.es" tvg-name="TV Costa Brava" group-title="Unclassified" tvg-logo="https://i.imgur.com/i6EnVZa.png" tvg-country="ES",TV Costa Brava [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVLHospitalet.es" tvg-name="TV L'Hospitalet" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Logotip_TV_L%27H.svg/960px-Logotip_TV_L%27H.svg.png" tvg-country="ES",TV L'Hospitalet [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
-https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR=
 #EXTINF:-1 tvg-id="TVA.es" tvg-name="TVA" group-title="Unclassified" tvg-logo="https://i.imgur.com/aobkgrS.png" tvg-country="ES",TVA [1080]
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es" tvg-name="TVE Internacional America" group-title="Unclassified" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" tvg-country="ES",TVE Internacional America [1080]
@@ -1197,7 +1364,7 @@ https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
 https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
 #EXTINF:-1 tvg-id="YleTV2.fi" tvg-name="Yle TV2" group-title="Unclassified" tvg-logo="https://i.imgur.com/4xkc6PL.png" tvg-country="FI",Yle TV2 [1080]
 https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8
-#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-name="RMC Decouverte" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" tvg-country="FR",RMC Decouverte [1080]
+#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-name="RMC Decouverte" group-title="Unclassified" tvg-logo="https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png" tvg-country="FR",RMC Decouverte [1080]
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr" tvg-name="RMC Story" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" tvg-country="FR",RMC Story [1080]
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
@@ -1205,8 +1372,6 @@ https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5MondeAsia.fr" tvg-name="TV5Monde Asia" group-title="Unclassified" tvg-logo="https://i.imgur.com/FRsRXRR.png" tvg-country="FR",TV5Monde Asia [1080]
 https://freem3u.xyz/api/live/play.m3u8?vid=9852
-#EXTINF:-1 tvg-id="ViaMatele.fr" tvg-name="ViaMatele" group-title="Unclassified" tvg-logo="https://i.imgur.com/XVCV9rj.png" tvg-country="FR",ViaMatele [1080]
-https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
 #EXTINF:-1 tvg-id="BestTV.gr" tvg-name="Best TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/AeeeDUc.png" tvg-country="GR",Best TV [1080]
 http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.gr" tvg-name="Channel 8" group-title="Unclassified" tvg-logo="https://www.channel8.gr/img/channel8.png" tvg-country="GR",Channel 8 [1080]
@@ -1254,8 +1419,6 @@ https://stream.carubantv.id/hls/0/stream.m3u8
 #EXTINF:-1 tvg-id="PujaTVAceh.id" tvg-name="Puja TV Aceh" group-title="Unclassified" tvg-logo="https://i.imgur.com/0TqABCL.png" tvg-country="ID",Puja TV Aceh [1080]
 #EXTVLCOPT:http-referrer=https://www.pujatvaceh.com/
 https://pujatv.siar.us/live/pujatv.m3u8
-#EXTINF:-1 tvg-id="RiauTV.id" tvg-name="Riau TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/1g8FtJi.png" tvg-country="ID",Riau TV [1080]
-http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="StaraTV.id" tvg-name="Stara TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png" tvg-country="ID",Stara TV [1080]
 #EXTVLCOPT:http-referrer=https://bandung.staratv.id/
 https://bandung.staratv.id/hls/0/stream.m3u8
@@ -1270,14 +1433,22 @@ https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGc
 https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="ComedyChannel.il" tvg-name="Comedy Channel" group-title="Unclassified" tvg-logo="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/5031/entry_id/fc0d8109a18a4db3b585f154d32bd5b1/version/93/width/288/height/153/" tvg-country="IL",Comedy Channel [1080]
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
-#EXTINF:-1 tvg-id="HSTV.in" tvg-name="HSTV" group-title="Unclassified" tvg-logo="https://ibb.co/Ng5nkX6F" tvg-country="IN",HSTV [1080]
-https://live.castmaxcloud.com/live/hstv.m3u8
+#EXTINF:-1 tvg-id="EconomyChannel.il" tvg-name="Economy Channel" group-title="Unclassified" tvg-logo="https://tv10.co.il/wp-content/uploads/2024/01/logotv10-1.png" tvg-country="IL",Economy Channel [1080]
+https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Foody.il" tvg-name="Foody" group-title="Unclassified" tvg-logo="https://images.open-epg.com/18748363.png" tvg-country="IL",Foody [1080]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="OneDoco.il" tvg-name="One Doco" group-title="Unclassified" tvg-logo="https://images.open-epg.com/18748370.png" tvg-country="IL",One Doco [1080]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="OneEdge.il" tvg-name="One Edge" group-title="Unclassified" tvg-logo="https://images.open-epg.com/x1761.png" tvg-country="IL",One Edge [1080]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="PravasiChannel.in" tvg-name="Pravasi Channel" group-title="Unclassified" tvg-logo="https://i.imgur.com/1dHarb7.png" tvg-country="IN",Pravasi Channel [1080]
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RPlus.in" tvg-name="R Plus" group-title="Unclassified" tvg-logo="https://i.imgur.com/XUnWcZF.png" tvg-country="IN",R Plus [1080]
-https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 #EXTINF:-1 tvg-id="RPlusGold.in" tvg-name="R Plus Gold" group-title="Unclassified" tvg-logo="https://i.imgur.com/dpI7XPC.png" tvg-country="IN",R Plus Gold [1080]
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8
+https://stream.ottlive.co.in/rplusgold/index.m3u8
+#EXTINF:-1 tvg-id="SantvaniChannel.in" tvg-name="Santvani Channel" group-title="Unclassified" tvg-logo="https://dtil.tmsimg.com/assets/s143763_ld_h15_aa.png?lock=720x540" tvg-country="IN",Santvani Channel [1080]
+https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="ShubhTV.in" tvg-name="Shubh TV" group-title="Unclassified" tvg-logo="https://dtil.tmsimg.com/assets/s143783_ld_h15_aa.png?lock=720x540" tvg-country="IN",Shubh TV [1080]
 https://d2g1vdc6ozl2o8.cloudfront.net/out/v1/0a0dc7d7911b4fddbb4dfc963fdd4b9e/index.m3u8
 #EXTINF:-1 tvg-id="TaazaTV.in" tvg-name="Taaza TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/4nTpQLC.png" tvg-country="IN",Taaza TV [1080]
@@ -1300,12 +1471,10 @@ https://ncdn.telewebion.ir/aftab/live/playlist.m3u8
 https://ncdn.telewebion.ir/sina/live/playlist.m3u8
 #EXTINF:-1 tvg-id="HamoonTV.ir" tvg-name="Hamoon TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/b/bc/Zahedan_Hamoon.png" tvg-country="IR",Hamoon TV [1080]
 https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8
-#EXTINF:-1 tvg-id="NoorTV.ir" tvg-name="Noor TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/c/ce/Qum_Noor_TV.svg/960px-Qum_Noor_TV.svg.png" tvg-country="IR",Noor TV [1080]
-https://ncdn.telewebion.ir/noor/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SahandTV.ir" tvg-name="Sahand TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/thumb/3/37/Tabriz_Sahand.svg/960px-Tabriz_Sahand.svg.png" tvg-country="IR",Sahand TV [1080]
 https://ncdn.telewebion.ir/sahand/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SemnanTV.ir" tvg-name="Semnan TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/fa/3/35/Semnan_TV.png" tvg-country="IR",Semnan TV [1088]
-https://ncdn.telewebion.ir/semnan/live/playlist.m3u8
+#EXTINF:-1 tvg-id="BikeChannel.it" tvg-name="Bike Channel" group-title="Unclassified" tvg-logo="https://i.imgur.com/WrNxg2k.png" tvg-country="IT",Bike Channel [1080]
+https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8
 #EXTINF:-1 tvg-id="CafeTV24.it" tvg-name="CafeTV24" group-title="Unclassified" tvg-logo="https://i.imgur.com/SRFzjja.png" tvg-country="IT",CafeTV24 [1080]
 https://srvx1.selftv.video/cafe/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Primocanale.it" tvg-name="Primocanale" group-title="Unclassified" tvg-logo="https://i.imgur.com/eunZ2Sa.png" tvg-country="IT",Primocanale [1080]
@@ -1335,6 +1504,8 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 https://stream.rdstv.radio/out/v1/ec85f72b87f04555aa41d616d5be41dc/index.m3u8
 #EXTINF:-1 tvg-id="RealTime.it" tvg-name="Real Time" group-title="Unclassified" tvg-logo="https://i.imgur.com/SPlk2Gx.png" tvg-country="IT",Real Time [1080]
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="ReggioTV.it" tvg-name="ReggioTV" group-title="Unclassified" tvg-logo="https://i.imgur.com/cEwJkRV.png" tvg-country="IT",ReggioTV [1080]
+https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
 #EXTINF:-1 tvg-id="RTCTelecalabria.it" tvg-name="RTC Telecalabria" group-title="Unclassified" tvg-logo="https://i.imgur.com/NnFopuS.png" tvg-country="IT",RTC Telecalabria [1080]
 https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="RTTRTrento.it" tvg-name="RTTR Trento" group-title="Unclassified" tvg-logo="https://i.imgur.com/6DyzN8M.png" tvg-country="IT",RTTR Trento [1080]
@@ -1343,6 +1514,8 @@ https://5f204aff97bee.streamlock.net/RTTRlive/livestream/playlist.m3u8
 https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TelecolorLombardia.it" tvg-name="Telecolor Lombardia" group-title="Unclassified" tvg-logo="https://i.imgur.com/QfJqBno.png" tvg-country="IT",Telecolor Lombardia [1080]
 https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8
+#EXTINF:-1 tvg-id="Telefoggia.it" tvg-name="Telefoggia" group-title="Unclassified" tvg-logo="https://i.imgur.com/ImvO2rV.png" tvg-country="IT",Telefoggia [1080]
+https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
 #EXTINF:-1 tvg-id="Telefriuli.it" tvg-name="Telefriuli" group-title="Unclassified" tvg-logo="https://i.imgur.com/He3uCs6.png" tvg-country="IT",Telefriuli [1080]
 https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleMia.it" tvg-name="TeleMia" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Telemia.png" tvg-country="IT",TeleMia [1080]
@@ -1351,23 +1524,30 @@ https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
 https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TVPrato.it" tvg-name="TV Prato" group-title="Unclassified" tvg-logo="https://i.imgur.com/72mAJtf.png" tvg-country="IT",TV Prato [1080]
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/index.m3u8
+#EXTINF:-1 tvg-id="JordanArchive.jo" tvg-name="Jordan Archive" group-title="Unclassified" tvg-logo="https://i.imgur.com/8UrCl4k.png" tvg-country="JO",Jordan Archive [1080]
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
+#EXTINF:-1 tvg-id="JordanDrama.jo" tvg-name="Jordan Drama" group-title="Unclassified" tvg-logo="https://i.imgur.com/gvIAEsJ.png" tvg-country="JO",Jordan Drama [1080]
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
 #EXTINF:-1 tvg-id="JordanTourism.jo" tvg-name="Jordan Tourism" group-title="Unclassified" tvg-logo="https://i.imgur.com/gpeIoU9.png" tvg-country="JO",Jordan Tourism [1080]
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioFannJordanStudio.jo" tvg-name="Radio Fann Jordan Studio" group-title="Unclassified" tvg-logo="https://cdn-profiles.tunein.com/s142626/images/logod.jpg" tvg-country="JO",Radio Fann Jordan Studio [1080]
+http://45.63.116.205/hls2/stream1.m3u8
+#EXTINF:-1 tvg-id="RadioYaqeenJordanCityView.jo" tvg-name="Radio Yaqeen Jordan City View" group-title="Unclassified" tvg-logo="https://i.imgur.com/wHOQU0R.png" tvg-country="JO",Radio Yaqeen Jordan City View [1080]
+http://45.63.116.205/hls4/stream1.m3u8
 #EXTINF:-1 tvg-id="RotanaTarabJordanCityView.jo" tvg-name="Rotana Tarab Jordan City View" group-title="Unclassified" tvg-logo="https://i.imgur.com/NjgOBts.png" tvg-country="JO",Rotana Tarab Jordan City View [1080]
 http://45.63.116.205/hls3/stream1.m3u8
+#EXTINF:-1 tvg-id="CTV9.kh" tvg-name="CTV 9" group-title="Unclassified" tvg-logo="https://i.imgur.com/jgVJt2G.png" tvg-country="KH",CTV 9 [1080]
+https://stream.pdtvhd.com/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-id="SEATV.kh" tvg-name="SEA TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/oZPorvg.png" tvg-country="KH",SEA TV [1080]
 https://seatv.netlinkbroadcaster.com/hls/test.m3u8
+#EXTINF:-1 tvg-id="TownTV.kh" tvg-name="Town TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/9fUGvVG.png" tvg-country="KH",Town TV [1080]
+https://stream.pdtvhd.com/LiveApp/streams/Townfullhd.m3u8
 #EXTINF:-1 tvg-id="TBSTV.kr" tvg-name="TBS TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/iOnWS6V.png" tvg-country="KR",TBS TV [1080]
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TV3.lt" tvg-name="TV3" group-title="Unclassified" tvg-logo="https://i.imgur.com/7nipq0y.png" tvg-country="LT",TV3 [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/29/index.m3u8
 #EXTINF:-1 tvg-id="ReTV.lv" tvg-name="Re TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/Z3cre5Xm.png" tvg-country="LV",Re TV [1080]
 https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="VoceaBasarabieiTV.md" tvg-name="Vocea Basarabiei TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/irP8QLs.png" tvg-country="MD",Vocea Basarabiei TV [1080]
 https://media.voceabasarabiei.md/vocea/bitrate_1080p.m3u8
-#EXTINF:-1 tvg-id="TVCGMNE.me" tvg-name="TVCG MNE" group-title="Unclassified" tvg-logo="https://i.imgur.com/pf8VEwf.png" tvg-country="ME",TVCG MNE [1080]
-https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
 #EXTINF:-1 tvg-id="MNBMongoliinMedee.mn" tvg-name="MNB Mongoliin Medee" group-title="Unclassified" tvg-logo="https://i.imgur.com/KUvJzUD.png" tvg-country="MN",MNB Mongoliin Medee [1080]
 https://live.mnb.mn/hls/mn2.stream.m3u8
 #EXTINF:-1 tvg-id="Canal10Durango.mx" tvg-name="Canal 10 Durango" group-title="Unclassified" tvg-logo="https://i.imgur.com/H34quHQ.png" tvg-country="MX",Canal 10 Durango [1080]
@@ -1381,25 +1561,24 @@ https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="Golden.mx" tvg-name="Golden" group-title="Unclassified" tvg-logo="https://i.imgur.com/NNd1lYl.png" tvg-country="MX",Golden [1080]
 http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" group-title="Unclassified" tvg-logo="https://i.imgur.com/SlSbcp3.png" tvg-country="MX",Golden Edge [1080]
-http://181.78.12.119:16123/play/ch47/index.m3u8
+http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
 #EXTINF:-1 tvg-id="RCGTV.mx" tvg-name="RCG TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/kYtAR26.png" tvg-country="MX",RCG TV [1080]
 https://video1.getstreamhosting.com:1936/8172/8172/playlist.m3u8
 #EXTINF:-1 tvg-id="SistemaMichoacanodeTV.mx" tvg-name="Sistema Michoacano de TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/7MXF4Fd.png" tvg-country="MX",Sistema Michoacano de TV [1080]
 https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
+#EXTINF:-1 tvg-id="TeleYucatan.mx" tvg-name="Tele Yucatan" group-title="Unclassified" tvg-logo="https://i.imgur.com/XkpDSmO.png" tvg-country="MX",Tele Yucatan [1080]
+#EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
+https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-name="TeleFormula" group-title="Unclassified" tvg-logo="https://i.imgur.com/y0a0xwY.png" tvg-country="MX",TeleFormula [1080]
 https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
 #EXTINF:-1 tvg-id="Telemax.mx" tvg-name="Telemax" group-title="Unclassified" tvg-logo="https://i.imgur.com/klhTyDU.png" tvg-country="MX",Telemax [1080]
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
-#EXTINF:-1 tvg-id="UMTV.mx" tvg-name="UMTV" group-title="Unclassified" tvg-logo="https://i.imgur.com/sjxVdPh.png" tvg-country="MX",UMTV [1080]
-https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
 #EXTINF:-1 tvg-id="UnivisionLatinAmerica.mx" tvg-name="Univision Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" tvg-country="MX",Univision Latin America [1080]
 http://138.121.15.230:9002/UNIVISION/index.m3u8
 #EXTINF:-1 tvg-id="XHGVTDT.mx" tvg-name="XHGV-TDT" group-title="Unclassified" tvg-logo="https://i.imgur.com/15kcNRb.png" tvg-country="MX",XHGV-TDT [1080]
 https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVC.ng" tvg-name="TVC" group-title="Unclassified" tvg-logo="https://i.imgur.com/ReV8R5S.png" tvg-country="NG",TVC [1080]
 http://212.5.144.156:8080/tvc/index.m3u8
-#EXTINF:-1 tvg-id="WapTV.ng" tvg-name="Wap TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/Djng8pI.png" tvg-country="NG",Wap TV [1080]
-https://newproxy3.vidivu.tv/waptv/index.m3u8
 #EXTINF:-1 tvg-id="BNRNieuwsradio.nl" tvg-name="BNR Nieuwsradio" group-title="Unclassified" tvg-logo="https://i.imgur.com/d0KLwkj.png" tvg-country="NL",BNR Nieuwsradio [1080]
 https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8
 #EXTINF:-1 tvg-id="OmroepWest.nl" tvg-name="Omroep West" group-title="Unclassified" tvg-logo="https://i.imgur.com/5IDb9fk.png" tvg-country="NL",Omroep West [1080]
@@ -1437,7 +1616,7 @@ https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-id="UStad.nl" tvg-name="UStad" group-title="Unclassified" tvg-logo="https://i.imgur.com/9F8ieEz.png" tvg-country="NL",UStad [1080]
 https://d18rwjdhpr8dcw.cloudfront.net/live/rtvutrecht/ustad/index.m3u8
 #EXTINF:-1 tvg-id="WOS.nl" tvg-name="WOS" group-title="Unclassified" tvg-logo="https://i.imgur.com/L7MUBIo.png" tvg-country="NL",WOS [1080]
-https://ms7.mx-cd.net/tv/99-660295/WOS.smil/playlist.m3u8
+https://ms7.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TeReo.nz" tvg-name="Te Reo" group-title="Unclassified" tvg-logo="https://i.imgur.com/3CNvYUN.png" tvg-country="NZ",Te Reo [1080]
 https://i.mjh.nz/.r/te-reo.m3u8
 #EXTINF:-1 tvg-id="WairarapaTV.nz" tvg-name="Wairarapa TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/xm4KBwE.png" tvg-country="NZ",Wairarapa TV [1080]
@@ -1450,28 +1629,32 @@ https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="RegionTVCallao.pe" tvg-name="Region TV Callao" group-title="Unclassified" tvg-logo="https://i.imgur.com/I4grcqk.png" tvg-country="PE",Region TV Callao [1080]
 https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
+#EXTINF:-1 tvg-id="TVBellaAsuncion.pe" tvg-name="TV Bella Asuncion" group-title="Unclassified" tvg-logo="https://i.imgur.com/H69eLFW.png" tvg-country="PE",TV Bella Asuncion [1080]
+https://s2.tvdatta.com:3687/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="UcayalinadeTelevision.pe" tvg-name="Ucayalina de Television" group-title="Unclassified" tvg-logo="https://i.imgur.com/jBhfcqy.png" tvg-country="PE",Ucayalina de Television [1080]
+https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
 #EXTINF:-1 tvg-id="ZindagiTV.pk" tvg-name="Zindagi TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/XBHvR5J.png" tvg-country="PK",Zindagi TV [1080]
 https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
 #EXTINF:-1 tvg-id="CanalPlusDomo.pl" tvg-name="Canal+ Domo" group-title="Unclassified" tvg-logo="https://i.imgur.com/Iz2BxbR.png" tvg-country="PL",Canal+ Domo [1080]
 http://92.114.85.87:8019/play/a008/index.m3u8
+#EXTINF:-1 tvg-id="PolsatGames.pl" tvg-name="Polsat Games" group-title="Unclassified" tvg-logo="https://i.imgur.com/OSCrBvh.png" tvg-country="PL",Polsat Games [1080]
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697
 #EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina" group-title="Unclassified" tvg-logo="https://i.imgur.com/IS0AW48.png" tvg-country="PL",Polsat Rodzina [1080]
 http://92.114.85.87:8014/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="Puls2.pl" tvg-name="Puls 2" group-title="Unclassified" tvg-logo="https://i.imgur.com/EOnzPiZ.png" tvg-country="PL",Puls 2 [1080]
 https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
-#EXTINF:-1 tvg-id="RedCarpetTVInternational.pl" tvg-name="Red Carpet TV International" group-title="Unclassified" tvg-logo="https://i.imgur.com/xf7UXCA.png" tvg-country="PL",Red Carpet TV International [1080]
-https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8
 #EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="Romance TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Romance_TV_Logo_10.2019.svg/960px-Romance_TV_Logo_10.2019.svg.png" tvg-country="PL",Romance TV [1080]
 http://92.114.85.87:8009/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="SciFi.pl" tvg-name="Sci Fi" group-title="Unclassified" tvg-logo="https://i.imgur.com/QEqai8a.png" tvg-country="PL",Sci Fi [1080]
-http://92.114.85.87:8003/play/a007/index.m3u8
+http://116.90.120.149:8000/play/a0l0/index.m3u8
 #EXTINF:-1 tvg-id="StarsTV.pl" tvg-name="Stars TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/NdITPCk.png" tvg-country="PL",Stars TV [1080]
 http://92.114.85.87:8001/play/a00o/index.m3u8
+#EXTINF:-1 tvg-id="TBNPolska.pl" tvg-name="TBN Polska" group-title="Unclassified" tvg-logo="https://ocdn.eu/ptv2-images-transforms/1/4fPkrxsb2dvLW1pZ3JhdGVkL3Ribi1wb2xza2EucG5nkpUCZADCw5UCACjCww" tvg-country="PL",TBN Polska [1080]
+https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
 #EXTINF:-1 tvg-id="TelewizjaiTTV.pl" tvg-name="Telewizja iTTV" group-title="Unclassified" tvg-logo="https://www.ittv.pl/media/images/ittv-logo.png" tvg-country="PL",Telewizja iTTV [1080]
 https://5d84fe297ee2b.streamlock.net/sercanie/scj_florek.stream_aac/playlist.m3u8
 #EXTINF:-1 tvg-id="TOPBarca.pl" tvg-name="TOP Barca" group-title="Unclassified" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/7c59e962-086b-4d64-afb3-7f83ca8c3377-width200-quality90.jpeg" tvg-country="PL",TOP Barca [1080]
 https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="TopMoviesPolska.pl" tvg-name="Top Movies Polska" group-title="Unclassified" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/39a979b9-49df-48c1-8c1c-5763828b60aa-width200-quality90.png" tvg-country="PL",Top Movies Polska [1080]
-https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8
 #EXTINF:-1 tvg-id="TVPuls.pl" tvg-name="TV Puls" group-title="Unclassified" tvg-logo="https://i.imgur.com/gXA7pai.png" tvg-country="PL",TV Puls [1080]
 https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-id="TVRegionalnaLubin.pl" tvg-name="TV Regionalna Lubin" group-title="Unclassified" tvg-logo="https://i.imgur.com/2WVNt3f.png" tvg-country="PL",TV Regionalna Lubin [1080]
@@ -1503,22 +1686,16 @@ https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/ch
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 #EXTINF:-1 tvg-id="TimelessDiziChannel.ro" tvg-name="Timeless Dizi Channel" group-title="Unclassified" tvg-logo="https://i.imgur.com/s3Sqd4L.png" tvg-country="RO",Timeless Dizi Channel [1080]
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
-#EXTINF:-1 tvg-id="RTVNoviPazar.rs" tvg-name="RTV Novi Pazar" group-title="Unclassified" tvg-logo="https://i.imgur.com/NpyRVyC.png" tvg-country="RS",RTV Novi Pazar [1080]
-https://tv.rtvnp.rs/stream.m3u8
 #EXTINF:-1 tvg-id="Arkhyz24.ru" tvg-name="Arkhyz 24" group-title="Unclassified" tvg-logo="https://i.imgur.com/blAtdkJ.png" tvg-country="RU",Arkhyz 24 [1080]
 https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
 #EXTINF:-1 tvg-id="BST.ru" tvg-name="BST" group-title="Unclassified" tvg-logo="https://i.imgur.com/IDotHmQ.png" tvg-country="RU",BST [1080]
 http://bst.bratsk.ru/hls/bst2/index.m3u8
 #EXTINF:-1 tvg-id="Dagestan.ru" tvg-name="Dagestan" group-title="Unclassified" tvg-logo="https://i.imgur.com/jumkRvc.png" tvg-country="RU",Dagestan [1080]
 https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
-#EXTINF:-1 tvg-id="Dushevnoe.ru" tvg-name="Dushevnoe" group-title="Unclassified" tvg-logo="https://i.imgur.com/vTRHAvD.png" tvg-country="RU",Dushevnoe [1080]
-http://stream.mcquack.net/213/index.m3u8
-#EXTINF:-1 tvg-id="InsaytTV.ru" tvg-name="Insayt TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/slLuRel.png" tvg-country="RU",Insayt TV [2160]
-http://stream.mcquack.net/361/index.m3u8
+#EXTINF:-1 tvg-id="InsaytTV.ru" tvg-name="Insayt TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/slLuRel.png" tvg-country="RU",Insayt TV [1080]
+https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="MirBelogorya.ru" tvg-name="Mir Belogorya" group-title="Unclassified" tvg-logo="https://mirbelogorya.ru/images/logo/Logo_Mir_Belogorya_purple_gradient.png" tvg-country="RU",Mir Belogorya [1080]
 http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8
-#EXTINF:-1 tvg-id="NTVSledstviyeveli.ru" tvg-name="NTV Sledstviye veli" group-title="Unclassified" tvg-logo="https://image.tmdb.org/t/p/original/qGCnptpQ9slUAoZ7e5y1Dk4TtjJ.png" tvg-country="RU",NTV Sledstviye veli [1080]
-https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8
 #EXTINF:-1 tvg-id="Priklyucheniya.ru" tvg-name="Priklyucheniya" group-title="Unclassified" tvg-logo="https://i.imgur.com/qQ6pPPQ.png" tvg-country="RU",Priklyucheniya [1080]
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Prima.ru" tvg-name="Prima" group-title="Unclassified" tvg-logo="https://i.imgur.com/33XGMch.png" tvg-country="RU",Prima [1920]
@@ -1535,14 +1712,10 @@ https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
 #EXTINF:-1 tvg-id="Sever.ru" tvg-name="Sever" group-title="Unclassified" tvg-logo="https://i.imgur.com/sTOQLYl.png" tvg-country="RU",Sever [1080]
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ShchyolkovskoeTV.ru" tvg-name="Shchyolkovskoe TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/0us6l04.png" tvg-country="RU",Shchyolkovskoe TV [1080]
-http://stream0.tv41.ru/live.m3u8
 #EXTINF:-1 tvg-id="Surgut24.ru" tvg-name="Surgut 24" group-title="Unclassified" tvg-logo="https://i.imgur.com/OxvqXMt.png" tvg-country="RU",Surgut 24 [1080]
 https://sitv.ru/vgtrk/stv.m3u8
 #EXTINF:-1 tvg-id="SvoyoTV.ru" tvg-name="Svoyo TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/3cP2fmX.png" tvg-country="RU",Svoyo TV [1080]
 https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
-#EXTINF:-1 tvg-id="TravelChannel.ru" tvg-name="Travel Channel" group-title="Unclassified" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/Travel_Channel_International.svg/revision/latest?cb=20191226223708" tvg-country="RU",Travel Channel [1080]
-http://stream.mcquack.net/231/index.m3u8
 #EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="TV Centr" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/72/TV_Tsentr_2013_Logo.svg" tvg-country="RU",TV Centr [1920]
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
@@ -1551,13 +1724,9 @@ https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="UgraTV.ru" tvg-name="Ugra-TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/561FRwI.png" tvg-country="RU",Ugra-TV [1080]
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniverTV.ru" tvg-name="Univer TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/r3u0mxr.png" tvg-country="RU",Univer TV [1080]
-https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Vmirezhivotnykh.ru" tvg-name="V mire zhivotnykh" group-title="Unclassified" tvg-logo="https://i.imgur.com/6uotdVQ.png" tvg-country="RU",V mire zhivotnykh [1080]
-http://stream.mcquack.net/241/index.m3u8
+https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="VmesteRF.ru" tvg-name="Vmeste-RF" group-title="Unclassified" tvg-logo="https://i.imgur.com/KI1qZNc.png" tvg-country="RU",Vmeste-RF [1080]
 https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Zhivayapriroda.ru" tvg-name="Zhivaya priroda" group-title="Unclassified" tvg-logo="https://i.imgur.com/9lHQPdN.png" tvg-country="RU",Zhivaya priroda [1080]
-http://stream.mcquack.net/225/index.m3u8
 #EXTINF:-1 tvg-id="ZvezdaPlus.ru" tvg-name="Zvezda Plus" group-title="Unclassified" tvg-logo="https://i.imgur.com/NNmjD9Z.png" tvg-country="RU",Zvezda Plus [1080]
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-id="AlSaudiyaAlaan.sa" tvg-name="Al Saudiya Alaan" group-title="Unclassified" tvg-logo="https://i.imgur.com/sEOjApe.png" tvg-country="SA",Al Saudiya Alaan [1080]
@@ -1629,6 +1798,8 @@ https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT2.tr" tvg-name="TRT 2" group-title="Unclassified" tvg-logo="https://i.imgur.com/iOCQdyD.png" tvg-country="TR",TRT 2 [1440]
 https://tv-trt2.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="TRT3.tr" tvg-name="TRT 3" group-title="Unclassified" tvg-logo="https://i.imgur.com/JrWFwBd.png" tvg-country="TR",TRT 3 [1080]
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
 #EXTINF:-1 tvg-id="TRTAvaz.tr" tvg-name="TRT Avaz" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png" tvg-country="TR",TRT Avaz [1440]
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-name="TRT Kurdi" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" tvg-country="TR",TRT Kurdi [1440]
@@ -1648,32 +1819,16 @@ https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Channel8.ua" tvg-name="Channel 8" group-title="Unclassified" tvg-logo="https://i.imgur.com/6Sr5vJD.png" tvg-country="UA",Channel 8 [1080]
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
-#EXTINF:-1 tvg-id="ContinentE.ua" tvg-name="Continent E" group-title="Unclassified" tvg-logo="https://i.imgur.com/9M9Y9hh.png" tvg-country="UA",Continent E [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/449/index.m3u8
 #EXTINF:-1 tvg-id="Dacha.ua" tvg-name="Dacha" group-title="Unclassified" tvg-logo="https://i.imgur.com/xq6p9BZ.png" tvg-country="UA",Dacha [1080]
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="Fashion.ua" tvg-name="Fashion" group-title="Unclassified" tvg-logo="https://ukrtvr.org/images/%D1%82%D0%B5%D0%BB%D0%B5%D0%B2%D0%B5%D0%B6%D1%96/%D1%81%D1%82%D0%B0%D1%80%D1%96_%D0%BB%D0%BE%D0%B3%D0%BE/FASHION%20TV%20UKRAINE/FASHION%20TV%20UKRAINE.png" tvg-country="UA",Fashion [1080]
-http://stream.mcquack.net/288/index.m3u8
 #EXTINF:-1 tvg-id="KusKus.ua" tvg-name="Kus-Kus" group-title="Unclassified" tvg-logo="https://i.imgur.com/4a4qX0P.png" tvg-country="UA",Kus-Kus [1080]
 https://dash2.antik.sk/live/test_kuskus_tv_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="Mega.ua" tvg-name="Mega" group-title="Unclassified" tvg-logo="https://i.imgur.com/Hsr0EvO.png" tvg-country="UA",Mega [1080]
-http://stream.mcquack.net/325/index.m3u8
 #EXTINF:-1 tvg-id="RAZ3.ua" tvg-name="RAZ 3" group-title="Unclassified" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/f/f4/RAZ_3.jpg/revision/latest?cb=20260831213225" tvg-country="UA",RAZ 3 [1080]
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=180&source=aHR0cDovLzE3Ni4xMjIuMTAzLjUxOjcwMDAvY2g2NS90cmFja3MtdjJhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTE3OC4xMzYuNDIuMjIwJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDcxMDcwMCZzdD1MXzZYc2M4elNra3RCaWYyVzU1dWF3
 #EXTINF:-1 tvg-id="RAZ3International.ua" tvg-name="RAZ 3 International" group-title="Unclassified" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/f/f4/RAZ_3.jpg/revision/latest?cb=20260831213225" tvg-country="UA",RAZ 3 International [1080]
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SaltTV.ua" tvg-name="Salt TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/Y3FRF0g.png" tvg-country="UA",Salt TV [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/398/index.m3u8
-#EXTINF:-1 tvg-id="STB.ua" tvg-name="STB" group-title="Unclassified" tvg-logo="https://i.imgur.com/DCbfsyW.png" tvg-country="UA",STB [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/156/index.m3u8
-#EXTINF:-1 tvg-id="TET.ua" tvg-name="TET" group-title="Unclassified" tvg-logo="https://i.imgur.com/Wu6wtbe.png" tvg-country="UA",TET [1080]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-http://stream.mcquack.net/338/index.m3u8
 #EXTINF:-1 tvg-id="ViasatExplore.ua" tvg-name="Viasat Explore" group-title="Unclassified" tvg-logo="https://i.imgur.com/RBqKj6R.png" tvg-country="UA",Viasat Explore [1080]
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
@@ -1682,8 +1837,6 @@ http://777905.live.tvstitch.com/playlist.m3u8?master=79&source=aHR0cDovLzE3Ni4xM
 #EXTVLCOPT:http-referrer=http://live.tvstitch.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36
 http://777905.live.tvstitch.com/playlist.m3u8?master=77&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoODQvdHJhY2tzLXYxYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA3NTMxMTAmc3Q9dTZrbUNadl9LWlpqMllkWVJRbDVBdw==
-#EXTINF:-1 tvg-id="Z.ua" tvg-name="Z" group-title="Unclassified" tvg-logo="https://i.imgur.com/E5aV5aa.png" tvg-country="UA",Z [1080]
-https://stream.ztv.zp.ua/hls/live.m3u8
 #EXTINF:-1 tvg-id="BritAsiaTV.uk" tvg-name="Brit Asia TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/ULm80XF.png" tvg-country="UK",Brit Asia TV [1080]
 https://hls.autopo.st/hls/britasiatv/index.m3u8
 #EXTINF:-1 tvg-id="HellenicTV.uk" tvg-name="Hellenic TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/NE7ddhC.png" tvg-country="UK",Hellenic TV [1080]
@@ -1691,7 +1844,7 @@ https://l5.cloudskep.com/hellenictv/htv/playlist.m3u8
 #EXTINF:-1 tvg-id="Pop.uk" tvg-name="Pop" group-title="Unclassified" tvg-logo="https://i.imgur.com/fGUlCY3.png" tvg-country="UK",Pop [1080]
 https://narrative-popkids-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RealWild.uk" tvg-name="Real Wild" group-title="Unclassified" tvg-logo="https://i.imgur.com/T9HHmAO.png" tvg-country="UK",Real Wild [1080]
-https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
+https://lds-realwild-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SetarehTV.uk" tvg-name="Setareh TV" group-title="Unclassified" tvg-country="UK",Setareh TV [1080]
 https://setarehhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SparkTV.uk" tvg-name="Spark TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/svc98Kg.png" tvg-country="UK",Spark TV [1080]
@@ -1700,30 +1853,30 @@ https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8
 https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TBNUK.uk" tvg-name="TBN UK" group-title="Unclassified" tvg-logo="https://i.imgur.com/vFllwLd.png" tvg-country="UK",TBN UK [1080p]
 https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
-#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-name="Big Ten Network" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" tvg-country="US",Big Ten Network [1080]
-http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 tvg-id="Bounce.us" tvg-name="Bounce" group-title="Unclassified" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRovgIthNmn9MgjbnrOV5Y_1fY8XLnmADvmGGUlACeIClMVnUaiTwBhYvyo0vKn4RQAfBk&usqp=CAU" tvg-country="US",Bounce [1080]
-http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
+#EXTINF:-1 tvg-id="Bravo.us" tvg-name="Bravo" group-title="Unclassified" tvg-logo="https://i.imgur.com/JmTIRLF.png" tvg-country="US",Bravo [1080]
+http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-id="BYUTV.us" tvg-name="BYU TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/mruGyuu.png" tvg-country="US",BYU TV [1080]
-https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8
+https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us" tvg-name="Discovery Theater Latin America" group-title="Unclassified" tvg-logo="https://i.imgur.com/AqR0Jkn.png" tvg-country="US",Discovery Theater Latin America [1080]
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-id="HBOLatinAmerica.us" tvg-name="HBO Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-country="US",HBO Latin America [1080]
 http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-id="HBOPlusLatinAmerica.us" tvg-name="HBO+ Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" tvg-country="US",HBO+ Latin America [1080]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
+#EXTINF:-1 tvg-id="IONMystery.us" tvg-name="ION Mystery" group-title="Unclassified" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjYpxzUVryBYUpJKt2cGw-xXkltOtiqS5qiVYSzQi23_sK3U4fQIexnHaGfW7NTpWQeaE&usqp=CAU" tvg-country="US",ION Mystery [1080]
+https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="KTOO360TV.us" tvg-name="KTOO 360TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/ppn5oJy.png" tvg-country="US",KTOO 360TV [1080]
 https://api.v3.invintus.com/StreamURI/persis/2147483647/KTOO360TV.stream/media.m3u8
+#EXTINF:-1 tvg-id="LoveNatureenEspanol.us" tvg-name="Love Nature en Espanol" group-title="Unclassified" tvg-logo="https://i.imgur.com/7uNdcWB.png" tvg-country="US",Love Nature en Espanol [1080]
+https://amg01515-amg01515c17-vizio-us-10418.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Portlandia.us" tvg-name="Portlandia" group-title="Unclassified" tvg-logo="https://i.imgur.com/I4KDvu9.png" tvg-country="US",Portlandia [1080]
 https://amc-portlandia-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="RCTV.us" tvg-name="RCTV" group-title="Unclassified" tvg-logo="https://i.imgur.com/DWwequ0.png" tvg-country="US",RCTV [1080]
 https://livestream.telvue.com/riflecmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="RealAmericasVoice.us" tvg-name="Real America's Voice" group-title="Unclassified" tvg-logo="https://i.imgur.com/l7tmTjX.png" tvg-country="US",Real America's Voice [1080]
 https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
-#EXTINF:-1 tvg-id="Revolt.us" tvg-name="Revolt" group-title="Unclassified" tvg-logo="https://i.imgur.com/eaYnGpH.png" tvg-country="US",Revolt [1080]
-http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 tvg-id="RVTV.us" tvg-name="RVTV" group-title="Unclassified" tvg-logo="https://i.imgur.com/pBBb0wx.png" tvg-country="US",RVTV [1080]
-https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8
+https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8
 #EXTINF:-1 tvg-id="ScientologyNetwork.us" tvg-name="Scientology Network" group-title="Unclassified" tvg-logo="https://i.imgur.com/HFmkjiR.png" tvg-country="US",Scientology Network [1080]
 https://stream6.scientology.org/master.m3u8
 #EXTINF:-1 tvg-id="SLOCountyChannel21.us" tvg-name="SLO County Channel 21" group-title="Unclassified" tvg-logo="https://i.imgur.com/CyQ472C.png" tvg-country="US",SLO County Channel 21 [1080]
@@ -1732,8 +1885,8 @@ https://agp-nimble.streamguys1.com/SLOC/SLOC/playlist.m3u8
 http://15.204.246.24:8080/SonyHD/index.m3u8
 #EXTINF:-1 tvg-id="SonyKALHindi.us" tvg-name="Sony KAL Hindi" group-title="Unclassified" tvg-logo="https://i.imgur.com/9Qq8DKh.png" tvg-country="US",Sony KAL Hindi [1080]
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="Starz.us" tvg-name="Starz" group-title="Unclassified" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-country="US",Starz [1080]
-http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 tvg-id="SparkTVLightLove.us" tvg-name="Spark TV Light & Love" group-title="Unclassified" tvg-logo="https://i.imgur.com/gDwP0b8.png" tvg-country="US",Spark TV Light & Love [1080]
+https://wurlcandlelight.global.transmit.live/hls/68714af3296cf9171b9d7de5/playlist.m3u8
 #EXTINF:-1 tvg-id="StudioUniversalLatinAmerica.us" tvg-name="Studio Universal Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png" tvg-country="US",Studio Universal Latin America [1080]
 http://15.204.246.24:8080/StudioUniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="TBNArmenia.us" tvg-name="TBN Armenia" group-title="Unclassified" tvg-logo="https://i.imgur.com/U5XsT3j.png" tvg-country="US",TBN Armenia [1080]
@@ -1747,23 +1900,21 @@ https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
 #EXTINF:-1 tvg-id="TED.us" tvg-name="TED" group-title="Unclassified" tvg-logo="https://i.imgur.com/KeIhwNP.png" tvg-country="US",TED [1080]
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
 #EXTINF:-1 tvg-id="TheHillTV.us" tvg-name="The Hill TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/Ioh5xbx.png" tvg-country="US",The Hill TV [1080]
-https://pb-aq5tqlshz44jr.akamaized.net/playlist.m3u8
+https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TheGrioTV.us" tvg-name="TheGrio TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/8nqbi9b.png" tvg-country="US",TheGrio TV [1080]
-https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
+https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTLatinAmerica.us" tvg-name="TNT Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" tvg-country="US",TNT Latin America [1080]
 http://45.171.64.30:6060/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="TribecaChannel.us" tvg-name="Tribeca Channel" group-title="Unclassified" tvg-logo="https://i.imgur.com/JCpFAll.png" tvg-country="US",Tribeca Channel [1080]
 https://amg02507-giantpictures-tribeca-xumo-ey2b7.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" group-title="Unclassified" tvg-logo="https://i.imgur.com/oT5CAvd.png" tvg-country="US",TUDN [1080p]
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-#EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="Unclassified" tvg-logo="https://i.imgur.com/Q7xrM2w.png" tvg-country="US",UniMas [1080p]
-https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
+#EXTINF:-1 tvg-id="UniMas.us" tvg-name="UniMas" group-title="Unclassified" tvg-logo="https://i.imgur.com/PGJOFD4.png" tvg-country="US",UniMas [1080p]
+https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
 #EXTINF:-1 tvg-id="UniversalTVLatinAmerica.us" tvg-name="Universal TV Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png" tvg-country="US",Universal TV Latin America [1080]
 http://15.204.246.24:8080/UniversalHD/index.m3u8
 #EXTINF:-1 tvg-id="Univision.us" tvg-name="Univision" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" tvg-country="US",Univision [1080p]
 https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
-#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us" tvg-name="USA Network Latin America" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" tvg-country="US",USA Network Latin America [1080]
-http://138.121.15.230:9002/USA/index.m3u8
 #EXTINF:-1 tvg-id="VICETV.us" tvg-name="VICE TV" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" tvg-country="US",VICE TV [1080]
 https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8
 #EXTINF:-1 tvg-id="VSiN.us" tvg-name="VSiN" group-title="Unclassified" tvg-logo="https://i.imgur.com/C4wIRxg.png" tvg-country="US",VSiN [1080]
@@ -1771,15 +1922,13 @@ https://vsin-sgrewind.streamguys1.com/scte/live-2k/playlist.m3u8
 #EXTINF:-1 tvg-id="WACX551.us" tvg-name="WACX 55.1" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/WACX_logo_2021.png/960px-WACX_logo_2021.png" tvg-country="US",WACX 55.1 [1080]
 https://6305c8676ce84.streamlock.net/live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="WATCDT571.us" tvg-name="WATC-DT 57.1" group-title="Unclassified" tvg-logo="https://i.imgur.com/FhIRe7O.png" tvg-country="US",WATC-DT 57.1 [1080]
-https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8
+https://tgn2.bozztv.com/watc57/watc57-1/watc57-1/index.m3u8
 #EXTINF:-1 tvg-id="WATCDT572.us" tvg-name="WATC-DT 57.2" group-title="Unclassified" tvg-logo="https://i.imgur.com/RAfuLul.png" tvg-country="US",WATC-DT 57.2 [1080]
 https://uni01rtmp.tulix.tv/watc57-2/watc57-2/playlist.m3u8
 #EXTINF:-1 tvg-id="WineWatchesWhiskey.us" tvg-name="Wine Watches & Whiskey" group-title="Unclassified" tvg-logo="https://i.imgur.com/MN89dfS.png" tvg-country="US",Wine Watches & Whiskey [1080]
 https://www-on-stirr.b-cdn.net/Wine-Watches-and-Whiskey/playlist.m3u8
 #EXTINF:-1 tvg-id="WomensSportsNetwork.us" tvg-name="Women's Sports Network" group-title="Unclassified" tvg-logo="https://i.imgur.com/rhIwUcQ.png" tvg-country="US",Women's Sports Network [1080]
 https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8
-#EXTINF:-1 tvg-id="YesNetwork.us" tvg-name="Yes Network" group-title="Unclassified" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png" tvg-country="US",Yes Network [1080]
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="AnNinhTV.vn" tvg-name="An Ninh TV" group-title="Unclassified" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/1a/ANTV_2023.png/revision/latest/scale-to-width-down/512?path-prefix=vi" tvg-country="VN",An Ninh TV [1080]
 https://freem3u.xyz/api/live/play.m3u8?vid=20
 #EXTINF:-1 tvg-id="CanThoTV3.vn" tvg-name="Can Tho TV 3" group-title="Unclassified" tvg-logo="https://i.ibb.co/d4G2PD9s/cantho3-2025.png" tvg-country="VN",Can Tho TV 3 [1080]
@@ -1788,11 +1937,11 @@ https://live.canthotv.vn/cs3/tv/chunklist.m3u8
 https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
 #EXTINF:-1 tvg-id="ONTrendingTV.vn" tvg-name="ON Trending TV" group-title="Unclassified" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab17%20-%20ON%20Trending%20TV.png" tvg-country="VN",ON Trending TV [1080]
 https://freem3u.xyz/api/live/play.m3u8?vid=186
+#EXTINF:-1 tvg-id="QPVN.vn" tvg-name="QPVN" group-title="Unclassified" tvg-logo="https://i.imgur.com/GQO7UNu.png" tvg-country="VN",QPVN [1080]
+https://qpvn.vn/live/qpvn/master.m3u8
 #EXTINF:-1 tvg-id="QuangNamTV.vn" tvg-name="Quang Nam TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/uWiOoVg.png" tvg-country="VN",Quang Nam TV [1080]
 https://freem3u.xyz/api/live/play.m3u8?vid=80
 #EXTINF:-1 tvg-id="QuangNgaiTV.vn" tvg-name="Quang Ngai TV" group-title="Unclassified" tvg-logo="https://i.imgur.com/QckiN3H.png" tvg-country="VN",Quang Ngai TV [1080]
 https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
 #EXTINF:-1 tvg-id="VietnamToday.vn" tvg-name="Vietnam Today" group-title="Unclassified" tvg-logo="https://i.imgur.com/xW9rY7s.png" tvg-country="VN",Vietnam Today [1080]
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
-#EXTINF:-1 tvg-id="VTV2.vn" tvg-name="VTV2" group-title="Unclassified" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/VTV2_logo_07-09-2026.png/960px-VTV2_logo_07-09-2026.png" tvg-country="VN",VTV2 [1080]
-http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
