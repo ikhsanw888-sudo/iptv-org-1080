@@ -1,12 +1,12 @@
 # iptv-org 1080 Scan Summary
 
-- Streams tested: **19389**
-- PASS: **13064**
-- REVIEW: **3988**
-- FAIL: **2334**
-- Eligible HLS at least 1080 lines before deduplication: **4686**
-- Unique channels selected: **3639**
-- STB-safe channels without special HTTP headers: **3443**
+- Streams tested: **19426**
+- PASS: **12986**
+- REVIEW: **4181**
+- FAIL: **2256**
+- Eligible HLS at least 1080 lines before deduplication: **4697**
+- Unique channels selected: **3655**
+- STB-safe channels without special HTTP headers: **3455**
 
 ## Outputs
 
@@ -22,32 +22,32 @@
 |---|---:|
 | Animation | 10 |
 | Auto | 9 |
-| Business | 27 |
-| Classic | 7 |
-| Comedy | 16 |
-| Cooking | 14 |
-| Culture | 39 |
-| Documentary | 76 |
-| Education | 48 |
-| Entertainment | 206 |
-| Family | 15 |
-| General | 695 |
-| Kids | 85 |
-| Legislative | 31 |
-| Lifestyle | 38 |
-| Movies | 142 |
-| Music | 271 |
-| News | 399 |
+| Business | 28 |
+| Classic | 8 |
+| Comedy | 15 |
+| Cooking | 16 |
+| Culture | 40 |
+| Documentary | 77 |
+| Education | 47 |
+| Entertainment | 214 |
+| Family | 16 |
+| General | 717 |
+| Kids | 88 |
+| Legislative | 35 |
+| Lifestyle | 41 |
+| Movies | 127 |
+| Music | 267 |
+| News | 417 |
 | Outdoor | 20 |
 | Public | 1 |
 | Relax | 1 |
-| Religious | 251 |
+| Religious | 254 |
 | Science | 7 |
-| Series | 71 |
+| Series | 72 |
 | Shop | 19 |
-| Sports | 167 |
-| Travel | 19 |
-| Unclassified | 950 |
-| Weather | 5 |
+| Sports | 162 |
+| Travel | 21 |
+| Unclassified | 920 |
+| Weather | 6 |
 
 > A GitHub-hosted runner may be blocked by geo-restricted streams that could still work from Indonesia. REVIEW items remain in the full report but are not included in generated playlists.
