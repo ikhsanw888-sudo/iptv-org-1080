@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca" tvg-name="ZenLIFE by Stingray" group-title="Relax" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" tvg-country="CA",ZenLIFE by Stingray [1080]
 https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="AdultSwimOffTheAir.us" tvg-name="Adult Swim Off The Air" group-title="Relax" tvg-logo="https://i.imgur.com/X2qhBpO.png" tvg-country="US",Adult Swim Off The Air [1080]
+https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8

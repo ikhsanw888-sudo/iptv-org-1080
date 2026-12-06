@@ -19,7 +19,7 @@ https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 #EXTINF:-1 tvg-id="ARDalpha.de" tvg-name="ARD-alpha" group-title="Education" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-country="DE",ARD-alpha [1080]
 https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 #EXTINF:-1 tvg-id="DaVinciAsia.de" tvg-name="Da Vinci Asia" group-title="Education" tvg-logo="https://i.imgur.com/iBx7K1M.png" tvg-country="DE",Da Vinci Asia [1080]
-https://vmttv.dpdns.org/tv360?id=davinci-hd
+https://freem3u.xyz/api/live/play.m3u8?vid=214
 #EXTINF:-1 tvg-id="NRWision.de" tvg-name="NRWision" group-title="Education" tvg-logo="https://i.imgur.com/RkF2Kmx.png" tvg-country="DE",NRWision [1080]
 https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="STVETelebasica.hn" tvg-name="STVE Telebasica" group-title="Education" tvg-logo="https://i.imgur.com/nUsq67m.png" tvg-country="HN",STVE Telebasica [1080]
@@ -30,14 +30,20 @@ https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
 https://932y4273djv8-hls-live.mariatvcdn.it/teleradiopace3/d2274c22e9ee09eb2eda01ed0496f8f5.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="OneTVESchoolCambodia.kh" tvg-name="One TV E-School Cambodia" group-title="Education" tvg-logo="https://i.imgur.com/wLzVdeT.png" tvg-country="KH",One TV E-School Cambodia [1080]
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
+#EXTINF:-1 tvg-id="RyongnamsanTelevision.kp" tvg-name="Ryongnamsan Television" group-title="Education" tvg-logo="https://i.imgur.com/1BHJjY4.png" tvg-country="KP",Ryongnamsan Television [1080]
+https://live.koryocdn.org/ryongnamsan/index.m3u8
 #EXTINF:-1 tvg-id="OUN.kr" tvg-name="OUN" group-title="Education" tvg-logo="https://i.imgur.com/7s6JtcU.png" tvg-country="KR",OUN [1080]
 https://live.knou.ac.kr/knou1/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="JaliscoTV.mx" tvg-name="Jalisco TV" group-title="Education" tvg-logo="https://i.imgur.com/N4meE8I.png" tvg-country="MX",Jalisco TV [1080]
 https://video0.rogohosting.com:19360/sisjalisciense/sisjalisciense.m3u8
 #EXTINF:-1 tvg-id="TVUG.mx" tvg-name="TV UG" group-title="Education" tvg-logo="https://i.imgur.com/pxkDpTU.jpeg" tvg-country="MX",TV UG [1080]
 https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
+#EXTINF:-1 tvg-id="PalestineEdu.ps" tvg-name="Palestine Edu" group-title="Education" tvg-logo="https://i.imgur.com/AwVHXyC.png" tvg-country="PS",Palestine Edu [1080]
+https://pbc.furrera.ps/PalestineEDU/index.m3u8
 #EXTINF:-1 tvg-id="DaVinci.ru" tvg-name="Da Vinci" group-title="Education" tvg-logo="https://i.imgur.com/V8AUJP6.png" tvg-country="RU",Da Vinci [1080]
 https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Doctor.ru" tvg-name="Doctor" group-title="Education" tvg-logo="https://i.imgur.com/VNirxxn.png" tvg-country="RU",Doctor [1080]
+https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DLTV1.th" tvg-name="DLTV 1" group-title="Education" tvg-logo="https://i.imgur.com/nLzdGeX.png" tvg-country="TH",DLTV 1 [1080]
 https://cdn-live.dltv.ac.th/dltv01.m3u8
 #EXTINF:-1 tvg-id="DLTV10.th" tvg-name="DLTV 10" group-title="Education" tvg-logo="https://i.imgur.com/TgN81Zr.png" tvg-country="TH",DLTV 10 [1080]
@@ -70,8 +76,8 @@ https://cdn-live.dltv.ac.th/dltv08.m3u8
 https://cdn-live.dltv.ac.th/dltv09.m3u8
 #EXTINF:-1 tvg-id="RChannel.th" tvg-name="R Channel" group-title="Education" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/R%20Channel.png" tvg-country="TH",R Channel [1080]
 http://180.180.243.239/streams/3/hls
-#EXTINF:-1 tvg-id="AlHiwarTV.uk" tvg-name="Al Hiwar TV" group-title="Education" tvg-logo="https://i.imgur.com/UjOxwdd.png" tvg-country="UK",Al Hiwar TV [1080]
-https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="EnglishClubTV.uk" tvg-name="English Club TV" group-title="Education" tvg-logo="https://i.imgur.com/9FMvaRK.png" tvg-country="UK",English Club TV [1080]
+https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BATVEducationalChannel.us" tvg-name="BATV Educational Channel" group-title="Education" tvg-logo="https://i.imgur.com/eDoJqtg.png" tvg-country="US",BATV Educational Channel [1080]
 https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CloudflareTV.us" tvg-name="Cloudflare TV" group-title="Education" tvg-logo="https://i.imgur.com/l4m0is8.jpeg" tvg-country="US",Cloudflare TV [1080]
@@ -92,5 +98,5 @@ https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sd
 https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="WorldChannel.us" tvg-name="World Channel" group-title="Education" tvg-logo="https://i.imgur.com/DMN8DOO.png" tvg-country="US",World Channel [1080]
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-id="HTV4.vn" tvg-name="HTV4" group-title="Education" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png" tvg-country="VN",HTV4 [1080]
-https://freem3u.xyz/api/live/play.m3u8?vid=9
+#EXTINF:-1 tvg-id="Vive.ve" tvg-name="Vive" group-title="Education" tvg-logo="https://i.imgur.com/VEYhkDq.png" tvg-country="VE",Vive [1080]
+http://200.59.191.177:8000/play/a0l6/index.m3u8

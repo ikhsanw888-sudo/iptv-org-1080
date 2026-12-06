@@ -2,14 +2,12 @@
 #EXTINF:-1 tvg-id="EuropaEuropa.ar" tvg-name="Europa Europa" group-title="Series" tvg-logo="https://i.imgur.com/w5SOfyJ.png" tvg-country="AR",Europa Europa [1080]
 https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8
 #EXTINF:-1 tvg-id="HauntTV.ca" tvg-name="HauntTV" group-title="Series" tvg-logo="https://haunt-tv.com/wp-content/uploads/2022/09/haunt-tv-logo.png" tvg-country="CA",HauntTV [1080]
-https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
+https://bamcahaunttvrakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl" tvg-name="Mega Ficcion" group-title="Series" tvg-logo="https://i.imgur.com/aQdhJie.png" tvg-country="CL",Mega Ficcion [1080]
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.de" tvg-name="AXN White" group-title="Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/AXN_White_logo_%282015%29.svg" tvg-country="DE",AXN White [1080]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://46.244.99.71:8181/stream/50/index.m3u8
-#EXTINF:-1 tvg-id="PlutoTVSeriescriminales.de" tvg-name="Pluto TV Series criminales" group-title="Series" tvg-logo="https://images.pluto.tv/channels/65cf6ab58145cb0008129ca8/colorLogoPNG.png" tvg-country="DE",Pluto TV Series criminales [1080]
-https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
 #EXTINF:-1 tvg-id="CTVDlaCiebieTV.ee" tvg-name="CTV Dla Ciebie TV" group-title="Series" tvg-logo="https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png" tvg-country="EE",CTV Dla Ciebie TV [1080]
 http://90.183.52.46:4000/play/a065/index.m3u8
 #EXTINF:-1 tvg-id="3CatPlatsbruts.es" tvg-name="3Cat Plats bruts" group-title="Series" tvg-logo="https://i.imgur.com/49ZENis.png" tvg-country="ES",3Cat Plats bruts [1080]
@@ -17,15 +15,13 @@ https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:-1 tvg-id="TodoNovelas.es" tvg-name="Todo Novelas" group-title="Series" tvg-logo="https://i.imgur.com/NuYwGok.png" tvg-country="ES",Todo Novelas [1080]
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 tvg-id="TVEStar.es" tvg-name="TVE Star" group-title="Series" tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" tvg-country="ES",TVE Star [1080]
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr" tvg-name="Sony One Blacklist" group-title="Series" tvg-logo="https://i.imgur.com/uJC8rXr.png" tvg-country="FR",Sony One Blacklist [1080]
-https://d1x87j1jmcypab.cloudfront.net/playlist.m3u8
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="VivaTelenovelas.il" tvg-name="Viva Telenovelas" group-title="Series" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" tvg-country="IL",Viva Telenovelas [1080]
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TlnovelasLatinAmerica.mx" tvg-name="Tlnovelas Latin America" group-title="Series" tvg-logo="https://i.imgur.com/Rvm38Mu.png" tvg-country="MX",Tlnovelas Latin America [1080]
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
-#EXTINF:-1 tvg-id="TlnovelasMexico.mx" tvg-name="Tlnovelas Mexico" group-title="Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png" tvg-country="MX",Tlnovelas Mexico [1080]
-http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 tvg-id="LatinaClasicos.pe" tvg-name="Latina Clasicos" group-title="Series" tvg-logo="https://i.imgur.com/q0dAWyj.png" tvg-country="PE",Latina Clasicos [1080]
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale" group-title="Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Polsat_Seriale_2021_gradient.svg/500px-Polsat_Seriale_2021_gradient.svg.png" tvg-country="PL",Polsat Seriale [1080]
@@ -40,6 +36,8 @@ https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCMasrDrama.sa" tvg-name="MBC Masr Drama" group-title="Series" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" tvg-country="SA",MBC Masr Drama [1080]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="TLPlus.sv" tvg-name="TL+" group-title="Series" tvg-logo="https://tlmas.elektamedia.com/assets/imgs/logo.png" tvg-country="SV",TL+ [1080]
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="BBCDrama.uk" tvg-name="BBC Drama" group-title="Series" tvg-logo="https://i.imgur.com/HctHhLL.png" tvg-country="UK",BBC Drama [1080]
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DontTellTheBride.uk" tvg-name="Don't Tell The Bride" group-title="Series" tvg-logo="https://i.imgur.com/h0bc3Fa.png" tvg-country="UK",Don't Tell The Bride [1080]
@@ -52,38 +50,42 @@ https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 http://92.114.85.87:8001/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="48Hours.us" tvg-name="48 Hours" group-title="Series" tvg-logo="https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png" tvg-country="US",48 Hours [1080]
 https://dai.google.com/linear/hls/event/JUr94WL2QAiVpGNHY5n5dA/master.m3u8
+#EXTINF:-1 tvg-id="AdultSwimBlackJesus.us" tvg-name="Adult Swim Black Jesus" group-title="Series" tvg-logo="https://i.imgur.com/QWzEK8i.png" tvg-country="US",Adult Swim Black Jesus [1080]
+https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimTheEricAndreShow.us" tvg-name="Adult Swim The Eric Andre Show" group-title="Series" tvg-logo="https://i.imgur.com/47za7Yq.png" tvg-country="US",Adult Swim The Eric Andre Show [1080]
+https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8
 #EXTINF:-1 tvg-id="AllRealitybyWEtv.us" tvg-name="All Reality by WE tv" group-title="Series" tvg-logo="https://i.imgur.com/hbJAs8h.png" tvg-country="US",All Reality by WE tv [1080]
 https://amc-absolutereality-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AllWeddingsWEtv.us" tvg-name="All Weddings WE tv" group-title="Series" tvg-logo="https://i.imgur.com/OjLCew5.png" tvg-country="US",All Weddings WE tv [1080]
 https://amc-allweddings-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us" tvg-name="AMC Series Latin America" group-title="Series" tvg-country="US",AMC Series Latin America [1080]
-https://streaming.onnethn.com/AMC/playlist.m3u8
+https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
 #EXTINF:-1 tvg-id="AntiquesRoadshowUK.us" tvg-name="Antiques Roadshow UK" group-title="Series" tvg-logo="https://i.imgur.com/rKWLv48.png" tvg-country="US",Antiques Roadshow UK [1080]
-https://bbc-antiquesroadshowuk-1-us.vizio.wurl.tv/playlist.m3u8
+https://bbc-antiquesroadshowuk-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Baywatch.us" tvg-name="Baywatch" group-title="Series" tvg-logo="https://i.imgur.com/c2esKHg.png" tvg-country="US",Baywatch [1080]
 https://baywatch-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CelebrityNameGame.us" tvg-name="Celebrity Name Game" group-title="Series" tvg-logo="https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png" tvg-country="US",Celebrity Name Game [1080]
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
 #EXTINF:-1 tvg-id="ColdCaseFiles.us" tvg-name="Cold Case Files" group-title="Series" tvg-logo="https://i.imgur.com/mowSfj6.png" tvg-country="US",Cold Case Files [1080]
-https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8
+https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DarkMatterTV.us" tvg-name="Dark Matter TV" group-title="Series" tvg-logo="https://i.imgur.com/9K8T3ND.png" tvg-country="US",Dark Matter TV [1080]
-https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8
+https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DealorNoDeal.us" tvg-name="Deal or No Deal" group-title="Series" tvg-logo="https://i.imgur.com/lZvNXA1.png" tvg-country="US",Deal or No Deal [1080]
-https://pb-gnznqq6l66wre.akamaized.net/Deal_or_No_Deal.m3u8
+https://amg00627-amg00627c21-samsung-nz-3876.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DesignatedSurvivor.us" tvg-name="Designated Survivor" group-title="Series" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6f31f52b-2b65-49eb-91e5-52e07edd1927/DesignatedSurvivor_Plex_1500x1000_Logo_Dark.png" tvg-country="US",Designated Survivor [1080]
 https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DoctorWhoClassic.us" tvg-name="Doctor Who Classic" group-title="Series" tvg-logo="https://i.imgur.com/JIqJQQM.png" tvg-country="US",Doctor Who Classic [1080]
-https://bbc-classicdrwho-1-us.xumo.wurl.tv/playlist.m3u8
+https://bbc-classicdrwho-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DogtheBountyHunter.us" tvg-name="Dog the Bounty Hunter" group-title="Series" tvg-logo="https://i.imgur.com/lMICupK.png" tvg-country="US",Dog the Bounty Hunter [1080]
-https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8
+https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DogWhisperer.us" tvg-name="Dog Whisperer" group-title="Series" tvg-logo="https://i.imgur.com/tgWypVJ.png" tvg-country="US",Dog Whisperer [1080]
-https://amg01201-amg01201c30-vizio-us-4216.playouts.now.amagi.tv/playlist.m3u8
+https://pb-ffpxvjshv4rxx.akamaized.net/Dog_Whisperer_with_Cesar_Millan.m3u8
 #EXTINF:-1 tvg-id="DuckDynasty.us" tvg-name="Duck Dynasty" group-title="Series" tvg-logo="https://i.imgur.com/vMcSlwm.png" tvg-country="US",Duck Dynasty [1080]
 https://pb-mfmqu5e0fq1lb.akamaized.net/Duck_Dynasty.m3u8
 #EXTINF:-1 tvg-id="FearFactor.us" tvg-name="Fear Factor" group-title="Series" tvg-logo="https://i.imgur.com/CIYnLWz.png" tvg-country="US",Fear Factor [1080]
 https://d2y1l0qikd751h.cloudfront.net/Fear_Factor.m3u8
 #EXTINF:-1 tvg-id="GhostHunters.us" tvg-name="Ghost Hunters" group-title="Series" tvg-logo="https://i.imgur.com/KdBr6rG.png" tvg-country="US",Ghost Hunters [1080]
-https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8
+https://amg00353-amg00353c30-samsung-nz-3439.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HellsKitchen.us" tvg-name="Hell's Kitchen" group-title="Series" tvg-logo="https://i.imgur.com/P9eT0O9.png" tvg-country="US",Hell's Kitchen [1080]
 https://pb-lf7eocnc8ua2e.akamaized.net/Hells_Kitchen_SONO10.m3u8
 #EXTINF:-1 tvg-id="HomeMadeNation.us" tvg-name="Home.Made.Nation" group-title="Series" tvg-logo="https://i.imgur.com/IdGNIoB.png" tvg-country="US",Home.Made.Nation [1080]
@@ -99,7 +101,7 @@ https://amg00353-amg00353c48-vizio-us-8534.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MBCDramaUSA.us" tvg-name="MBC Drama USA" group-title="Series" tvg-logo="https://i.imgur.com/g5PWnqp.png" tvg-country="US",MBC Drama USA [1080]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
 #EXTINF:-1 tvg-id="MidsomerMurders.us" tvg-name="Midsomer Murders" group-title="Series" tvg-logo="https://i.imgur.com/VFqfyfY.png" tvg-country="US",Midsomer Murders [1080]
-https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8
+https://all3media-midsomer-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MST3K.us" tvg-name="MST3K" group-title="Series" tvg-logo="https://i.imgur.com/2LSdcga.png" tvg-country="US",MST3K [1080]
 https://amg00163-shoutfactory-mst3k-xumo-r2pwd.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Mythbusters.us" tvg-name="Mythbusters" group-title="Series" tvg-logo="https://i.imgur.com/wzzjvcH.png" tvg-country="US",Mythbusters [1080]
@@ -111,25 +113,27 @@ https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="OnPatrolLive.us" tvg-name="On Patrol: Live" group-title="Series" tvg-logo="https://i.imgur.com/OAThfQx.png" tvg-country="US",On Patrol: Live [1080]
 https://linear-1287.frequency.stream/mt/vizio/1287/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="PBSAntiquesRoadshow.us" tvg-name="PBS Antiques Roadshow" group-title="Series" tvg-logo="https://i.imgur.com/U9CYaok.png" tvg-country="US",PBS Antiques Roadshow [1080]
-https://amg02333-pbs-amg02333c8-firetv-us-4239.playouts.now.amagi.tv/playlist.m3u8
+https://amg02333-pbs-amg02333c8-vizio-us-4411.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PBSNature.us" tvg-name="PBS Nature" group-title="Series" tvg-logo="https://i.imgur.com/Brry7cZ.png" tvg-country="US",PBS Nature [1080]
-https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
+https://amg02333-pbs-amg02333c11-firetv-us-4242.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheAsylum.us" tvg-name="The Asylum" group-title="Series" tvg-logo="https://i.imgur.com/dx9tt1B.png" tvg-country="US",The Asylum [1080]
 https://d1i3g4v4xlfhad.cloudfront.net/The_Asylum.m3u8
 #EXTINF:-1 tvg-id="TheBobRossChannel.us" tvg-name="The Bob Ross Channel" group-title="Series" tvg-country="US",The Bob Ross Channel [1080]
 https://wurlcineverse.global.transmit.live/hls/678863ef58870f59fceabf94/v1/cinedigm_entertainment_corp_thebobrosschannel_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="TheConners.us" tvg-name="The Conners" group-title="Series" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3acd803e-a5e3-430c-a34e-508123d2bd95/TheConners_1500x1000_Logo_Dark.png" tvg-country="US",The Conners [1080]
-https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8
+https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheLoop.us" tvg-name="The Loop" group-title="Series" tvg-logo="https://i.imgur.com/iyYLuJj.png" tvg-country="US",The Loop [1080]
 https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us" tvg-name="The Walking Dead Universe" group-title="Series" tvg-logo="https://i.imgur.com/IwJ5Pnc.png" tvg-country="US",The Walking Dead Universe [1080]
-https://amc-twdfanexperience-1-us.xumo.wurl.tv/playlist.m3u8
+https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ThisOldHouse.us" tvg-name="This Old House" group-title="Series" tvg-logo="https://i.imgur.com/nrVLyE6.png" tvg-country="US",This Old House [1080]
 https://pb-qmu0m4a1cb5dj.akamaized.net/This_Old_House.m3u8
 #EXTINF:-1 tvg-id="TinyHouseNation.us" tvg-name="Tiny House Nation" group-title="Series" tvg-logo="https://i.imgur.com/ai1P06C.png" tvg-country="US",Tiny House Nation [1080]
 https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="TNTNovelas.us" tvg-name="TNT Novelas" group-title="Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" tvg-country="US",TNT Novelas [1080]
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
+#EXTINF:-1 tvg-id="TNTSeriesLatinAmerica.us" tvg-name="TNT Series Latin America" group-title="Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" tvg-country="US",TNT Series Latin America [1080]
+https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
 #EXTINF:-1 tvg-id="TrueCrimeNetwork.us" tvg-name="True Crime Network" group-title="Series" tvg-logo="https://www.truecrimenetworktv.com/sites/all/themes/jntheme/images/tcnetwork-logo-main.png" tvg-country="US",True Crime Network [1080]
 https://amg00979-amg00979c1-firetv-us-3622.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UniversalCrime.us" tvg-name="Universal Crime" group-title="Series" tvg-logo="https://i.imgur.com/OwSlGMu.png" tvg-country="US",Universal Crime [1080]
@@ -142,5 +146,3 @@ https://amg00353-amg00353c38-vizio-us-10595.playouts.now.amagi.tv/playlist.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=192
 #EXTINF:-1 tvg-id="ONCine.vn" tvg-name="ON Cine" group-title="Series" tvg-logo="https://i.ibb.co/Jw0J5fnW/IMG-2509.png" tvg-country="VN",ON Cine [1080]
 https://freem3u.xyz/api/live/play.m3u8?vid=176
-#EXTINF:-1 tvg-id="ONPhimViet.vn" tvg-name="ON Phim Viet" group-title="Series" tvg-logo="https://i.ibb.co/Swvp1vwM/IMG-2525.jpg" tvg-country="VN",ON Phim Viet [1080]
-https://vmttv.dpdns.org/tv360?id=175
